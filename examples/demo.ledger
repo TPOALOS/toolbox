@@ -1,0 +1,1924 @@
+option "reporting_currency" "TRY"
+
+2025-05-01 open Assets:Bank:Checking TRY
+2025-05-01 open Assets:Bank:Savings TRY
+2025-05-01 open Assets:Cash TRY
+2025-05-01 open Assets:Invest:USD USD
+2025-05-01 open Liabilities:CreditCard TRY
+2025-05-01 open Liabilities:Loan TRY
+2025-05-01 open Equity:Opening TRY
+2025-05-01 open Income:Salary TRY
+2025-05-01 open Income:Interest TRY
+2025-05-01 open Expenses:Groceries TRY
+2025-05-01 open Expenses:Subscriptions TRY
+2025-05-01 open Expenses:Health TRY
+2025-05-01 open Expenses:Transport TRY
+2025-05-01 open Expenses:Dining TRY
+2025-05-01 open Expenses:Utilities TRY
+2025-05-01 open Expenses:Rent TRY
+2025-05-01 open Expenses:Shopping TRY
+2025-05-01 open Expenses:Travel TRY
+2025-05-01 open Expenses:Fees TRY
+
+budget Expenses:Groceries 9000 TRY monthly
+budget Expenses:Dining 4000 TRY monthly
+budget Expenses:Transport 3500 TRY monthly
+budget Expenses:Shopping 3000 TRY monthly
+
+2025-05-01 * "Opening balances"
+  Assets:Bank:Checking   40000.00 TRY
+  Assets:Bank:Savings    120000.00 TRY
+  Liabilities:Loan       -180000.00 TRY
+  Equity:Opening
+
+2025-05-01 price USD 30.00 TRY
+2025-05-15 price USD 30.43 TRY
+2025-05-01 * "Acme Corp" "salary"
+  Assets:Bank:Checking   42000.00 TRY
+  Income:Salary
+
+2025-05-03 * "Landlord" "rent"
+  Expenses:Rent   14500.00 TRY
+  Assets:Bank:Checking
+
+2025-05-05 * "Loan payment"
+  Liabilities:Loan   4200.00 TRY
+  Assets:Bank:Checking
+
+2025-05-08 * "Netflix"
+  Expenses:Subscriptions   149.99 TRY
+  Liabilities:CreditCard
+
+2025-05-08 * "Spotify"
+  Expenses:Subscriptions   59.99 TRY
+  Liabilities:CreditCard
+
+2025-05-08 * "Fitness Club"
+  Expenses:Subscriptions   899.00 TRY
+  Liabilities:CreditCard
+
+2025-05-13 * "Migros"
+  Expenses:Groceries   311.57 TRY
+  Liabilities:CreditCard
+
+2025-05-18 * "Migros"
+  Expenses:Groceries   560.84 TRY
+  Liabilities:CreditCard
+
+2025-05-02 * "BIM"
+  Expenses:Groceries   281.87 TRY
+  Liabilities:CreditCard
+
+2025-05-14 * "Carrefour"
+  Expenses:Groceries   309.38 TRY
+  Liabilities:CreditCard
+
+2025-05-03 * "Carrefour"
+  Expenses:Groceries   300.24 TRY
+  Liabilities:CreditCard
+
+2025-05-19 * "Migros"
+  Expenses:Groceries   1055.33 TRY
+  Liabilities:CreditCard
+
+2025-05-21 * "Migros"
+  Expenses:Groceries   740.54 TRY
+  Liabilities:CreditCard
+
+2025-05-02 * "Kebap House"
+  Expenses:Dining   204.22 TRY
+  Liabilities:CreditCard
+
+2025-05-28 * "Kebap House"
+  Expenses:Dining   330.60 TRY
+  Liabilities:CreditCard
+
+2025-05-05 * "Pizza Place"
+  Expenses:Dining   241.25 TRY
+  Liabilities:CreditCard
+
+2025-05-10 * "Pizza Place"
+  Expenses:Dining   604.39 TRY
+  Liabilities:CreditCard
+
+2025-05-06 * "Kebap House"
+  Expenses:Dining   482.43 TRY
+  Liabilities:CreditCard
+
+2025-05-21 * "Kebap House"
+  Expenses:Dining   373.65 TRY
+  Liabilities:CreditCard
+
+2025-05-23 * "Shell"
+  Expenses:Transport   1095.06 TRY
+  Assets:Bank:Checking
+
+2025-05-20 * "Shell"
+  Expenses:Transport   1047.49 TRY
+  Assets:Bank:Checking
+
+2025-05-18 * "Opet"
+  Expenses:Transport   1244.06 TRY
+  Assets:Bank:Checking
+
+2025-05-15 * "Opet"
+  Expenses:Transport   953.11 TRY
+  Assets:Bank:Checking
+
+2025-05-12 * "Electric Company" "electricity"
+  Expenses:Utilities   611.48 TRY
+  Assets:Bank:Checking
+
+2025-05-25 * "Credit card payment"
+  Liabilities:CreditCard   8907.86 TRY
+  Assets:Bank:Checking
+
+2025-05-26 * "Transfer to savings"
+  Assets:Bank:Savings   5000.00 TRY
+  Assets:Bank:Checking
+
+2025-05-28 * "Bank" "interest"
+  Assets:Bank:Savings   1211.93 TRY
+  Income:Interest
+
+2025-06-15 price USD 30.68 TRY
+2025-06-01 * "Acme Corp" "salary"
+  Assets:Bank:Checking   42000.00 TRY
+  Income:Salary
+
+2025-06-03 * "Landlord" "rent"
+  Expenses:Rent   14500.00 TRY
+  Assets:Bank:Checking
+
+2025-06-05 * "Loan payment"
+  Liabilities:Loan   4200.00 TRY
+  Assets:Bank:Checking
+
+2025-06-08 * "Netflix"
+  Expenses:Subscriptions   149.99 TRY
+  Liabilities:CreditCard
+
+2025-06-08 * "Spotify"
+  Expenses:Subscriptions   59.99 TRY
+  Liabilities:CreditCard
+
+2025-06-08 * "Fitness Club"
+  Expenses:Subscriptions   899.00 TRY
+  Liabilities:CreditCard
+
+2025-06-17 * "Carrefour"
+  Expenses:Groceries   993.87 TRY
+  Liabilities:CreditCard
+
+2025-06-24 * "Carrefour"
+  Expenses:Groceries   494.75 TRY
+  Liabilities:CreditCard
+
+2025-06-03 * "Migros"
+  Expenses:Groceries   685.14 TRY
+  Liabilities:CreditCard
+
+2025-06-06 * "A101"
+  Expenses:Groceries   379.19 TRY
+  Liabilities:CreditCard
+
+2025-06-16 * "Carrefour"
+  Expenses:Groceries   283.33 TRY
+  Liabilities:CreditCard
+
+2025-06-22 * "Migros"
+  Expenses:Groceries   899.89 TRY
+  Liabilities:CreditCard
+
+2025-06-19 * "A101"
+  Expenses:Groceries   539.10 TRY
+  Liabilities:CreditCard
+
+2025-06-12 * "Carrefour"
+  Expenses:Groceries   742.91 TRY
+  Liabilities:CreditCard
+
+2025-06-03 * "Kebap House"
+  Expenses:Dining   671.23 TRY
+  Liabilities:CreditCard
+
+2025-06-16 * "Pizza Place"
+  Expenses:Dining   525.36 TRY
+  Liabilities:CreditCard
+
+2025-06-02 * "Pizza Place"
+  Expenses:Dining   544.78 TRY
+  Liabilities:CreditCard
+
+2025-06-21 * "Pizza Place"
+  Expenses:Dining   696.41 TRY
+  Liabilities:CreditCard
+
+2025-06-27 * "Cafe Nero"
+  Expenses:Dining   327.99 TRY
+  Liabilities:CreditCard
+
+2025-06-13 * "Pizza Place"
+  Expenses:Dining   360.44 TRY
+  Liabilities:CreditCard
+
+2025-06-12 * "Shell"
+  Expenses:Transport   1127.64 TRY
+  Assets:Bank:Checking
+
+2025-06-16 * "Shell"
+  Expenses:Transport   852.75 TRY
+  Assets:Bank:Checking
+
+2025-06-10 * "Shell"
+  Expenses:Transport   1216.85 TRY
+  Assets:Bank:Checking
+
+2025-06-12 * "Electric Company" "electricity"
+  Expenses:Utilities   708.63 TRY
+  Assets:Bank:Checking
+
+2025-06-25 * "Credit card payment"
+  Liabilities:CreditCard   9350.09 TRY
+  Assets:Bank:Checking
+
+2025-06-26 * "Transfer to savings"
+  Assets:Bank:Savings   5000.00 TRY
+  Assets:Bank:Checking
+
+2025-06-28 * "Bank" "interest"
+  Assets:Bank:Savings   1098.60 TRY
+  Income:Interest
+
+2025-06-06 * "Teknosa"
+  Expenses:Shopping   1944.28 TRY
+  Liabilities:CreditCard
+
+2025-07-15 price USD 31.08 TRY
+2025-07-01 * "Acme Corp" "salary"
+  Assets:Bank:Checking   42000.00 TRY
+  Income:Salary
+
+2025-07-03 * "Landlord" "rent"
+  Expenses:Rent   14500.00 TRY
+  Assets:Bank:Checking
+
+2025-07-05 * "Loan payment"
+  Liabilities:Loan   4200.00 TRY
+  Assets:Bank:Checking
+
+2025-07-08 * "Netflix"
+  Expenses:Subscriptions   149.99 TRY
+  Liabilities:CreditCard
+
+2025-07-08 * "Spotify"
+  Expenses:Subscriptions   59.99 TRY
+  Liabilities:CreditCard
+
+2025-07-08 * "Fitness Club"
+  Expenses:Subscriptions   899.00 TRY
+  Liabilities:CreditCard
+
+2025-07-27 * "Carrefour"
+  Expenses:Groceries   984.39 TRY
+  Liabilities:CreditCard
+
+2025-07-09 * "Carrefour"
+  Expenses:Groceries   1088.50 TRY
+  Liabilities:CreditCard
+
+2025-07-22 * "Carrefour"
+  Expenses:Groceries   1064.07 TRY
+  Liabilities:CreditCard
+
+2025-07-05 * "Migros"
+  Expenses:Groceries   399.79 TRY
+  Liabilities:CreditCard
+
+2025-07-08 * "BIM"
+  Expenses:Groceries   260.25 TRY
+  Liabilities:CreditCard
+
+2025-07-27 * "BIM"
+  Expenses:Groceries   473.33 TRY
+  Liabilities:CreditCard
+
+2025-07-01 * "BIM"
+  Expenses:Groceries   606.10 TRY
+  Liabilities:CreditCard
+
+2025-07-20 * "Pizza Place"
+  Expenses:Dining   345.68 TRY
+  Liabilities:CreditCard
+
+2025-07-05 * "Pizza Place"
+  Expenses:Dining   626.79 TRY
+  Liabilities:CreditCard
+
+2025-07-20 * "Pizza Place"
+  Expenses:Dining   531.62 TRY
+  Liabilities:CreditCard
+
+2025-07-02 * "Cafe Nero"
+  Expenses:Dining   647.76 TRY
+  Liabilities:CreditCard
+
+2025-07-25 * "Pizza Place"
+  Expenses:Dining   594.89 TRY
+  Liabilities:CreditCard
+
+2025-07-13 * "Opet"
+  Expenses:Transport   975.88 TRY
+  Assets:Bank:Checking
+
+2025-07-16 * "Opet"
+  Expenses:Transport   743.57 TRY
+  Assets:Bank:Checking
+
+2025-07-03 * "Shell"
+  Expenses:Transport   1008.44 TRY
+  Assets:Bank:Checking
+
+2025-07-12 * "Electric Company" "electricity"
+  Expenses:Utilities   521.45 TRY
+  Assets:Bank:Checking
+
+2025-07-25 * "Credit card payment"
+  Liabilities:CreditCard   9160.44 TRY
+  Assets:Bank:Checking
+
+2025-07-26 * "Transfer to savings"
+  Assets:Bank:Savings   5000.00 TRY
+  Assets:Bank:Checking
+
+2025-07-28 * "Bank" "interest"
+  Assets:Bank:Savings   940.95 TRY
+  Income:Interest
+
+2025-07-20 * "Buy dollars"
+  Assets:Invest:USD   100.00 USD @ 31.08 TRY
+  Assets:Bank:Checking
+
+2025-08-15 price USD 31.68 TRY
+2025-08-01 * "Acme Corp" "salary"
+  Assets:Bank:Checking   42000.00 TRY
+  Income:Salary
+
+2025-08-03 * "Landlord" "rent"
+  Expenses:Rent   14500.00 TRY
+  Assets:Bank:Checking
+
+2025-08-05 * "Loan payment"
+  Liabilities:Loan   4200.00 TRY
+  Assets:Bank:Checking
+
+2025-08-08 * "Netflix"
+  Expenses:Subscriptions   149.99 TRY
+  Liabilities:CreditCard
+
+2025-08-08 * "Spotify"
+  Expenses:Subscriptions   59.99 TRY
+  Liabilities:CreditCard
+
+2025-08-08 * "Fitness Club"
+  Expenses:Subscriptions   899.00 TRY
+  Liabilities:CreditCard
+
+2025-08-12 * "Migros"
+  Expenses:Groceries   309.77 TRY
+  Liabilities:CreditCard
+
+2025-08-07 * "Carrefour"
+  Expenses:Groceries   376.27 TRY
+  Liabilities:CreditCard
+
+2025-08-09 * "A101"
+  Expenses:Groceries   761.94 TRY
+  Liabilities:CreditCard
+
+2025-08-16 * "Migros"
+  Expenses:Groceries   348.05 TRY
+  Liabilities:CreditCard
+
+2025-08-16 * "Carrefour"
+  Expenses:Groceries   658.34 TRY
+  Liabilities:CreditCard
+
+2025-08-10 * "Migros"
+  Expenses:Groceries   372.50 TRY
+  Liabilities:CreditCard
+
+2025-08-24 * "Cafe Nero"
+  Expenses:Dining   428.88 TRY
+  Liabilities:CreditCard
+
+2025-08-23 * "Kebap House"
+  Expenses:Dining   448.49 TRY
+  Liabilities:CreditCard
+
+2025-08-07 * "Pizza Place"
+  Expenses:Dining   368.11 TRY
+  Liabilities:CreditCard
+
+2025-08-23 * "Pizza Place"
+  Expenses:Dining   655.36 TRY
+  Liabilities:CreditCard
+
+2025-08-25 * "Pizza Place"
+  Expenses:Dining   335.01 TRY
+  Liabilities:CreditCard
+
+2025-08-28 * "Shell"
+  Expenses:Transport   1187.34 TRY
+  Assets:Bank:Checking
+
+2025-08-09 * "Opet"
+  Expenses:Transport   1335.78 TRY
+  Assets:Bank:Checking
+
+2025-08-12 * "Shell"
+  Expenses:Transport   1072.81 TRY
+  Assets:Bank:Checking
+
+2025-08-25 * "Opet"
+  Expenses:Transport   1145.51 TRY
+  Assets:Bank:Checking
+
+2025-08-12 * "Electric Company" "electricity"
+  Expenses:Utilities   848.60 TRY
+  Assets:Bank:Checking
+
+2025-08-25 * "Credit card payment"
+  Liabilities:CreditCard   9273.04 TRY
+  Assets:Bank:Checking
+
+2025-08-26 * "Transfer to savings"
+  Assets:Bank:Savings   5000.00 TRY
+  Assets:Bank:Checking
+
+2025-08-28 * "Bank" "interest"
+  Assets:Bank:Savings   1203.33 TRY
+  Income:Interest
+
+2025-09-15 price USD 32.01 TRY
+2025-09-01 * "Acme Corp" "salary"
+  Assets:Bank:Checking   42000.00 TRY
+  Income:Salary
+
+2025-09-03 * "Landlord" "rent"
+  Expenses:Rent   14500.00 TRY
+  Assets:Bank:Checking
+
+2025-09-05 * "Loan payment"
+  Liabilities:Loan   4200.00 TRY
+  Assets:Bank:Checking
+
+2025-09-08 * "Netflix"
+  Expenses:Subscriptions   149.99 TRY
+  Liabilities:CreditCard
+
+2025-09-08 * "Spotify"
+  Expenses:Subscriptions   59.99 TRY
+  Liabilities:CreditCard
+
+2025-09-08 * "Fitness Club"
+  Expenses:Subscriptions   899.00 TRY
+  Liabilities:CreditCard
+
+2025-09-27 * "Carrefour"
+  Expenses:Groceries   878.89 TRY
+  Liabilities:CreditCard
+
+2025-09-08 * "BIM"
+  Expenses:Groceries   689.99 TRY
+  Liabilities:CreditCard
+
+2025-09-12 * "Migros"
+  Expenses:Groceries   1091.16 TRY
+  Liabilities:CreditCard
+
+2025-09-26 * "A101"
+  Expenses:Groceries   651.40 TRY
+  Liabilities:CreditCard
+
+2025-09-07 * "A101"
+  Expenses:Groceries   630.14 TRY
+  Liabilities:CreditCard
+
+2025-09-24 * "A101"
+  Expenses:Groceries   1061.75 TRY
+  Liabilities:CreditCard
+
+2025-09-12 * "Migros"
+  Expenses:Groceries   437.39 TRY
+  Liabilities:CreditCard
+
+2025-09-16 * "Kebap House"
+  Expenses:Dining   355.62 TRY
+  Liabilities:CreditCard
+
+2025-09-16 * "Pizza Place"
+  Expenses:Dining   692.33 TRY
+  Liabilities:CreditCard
+
+2025-09-20 * "Kebap House"
+  Expenses:Dining   429.33 TRY
+  Liabilities:CreditCard
+
+2025-09-21 * "Cafe Nero"
+  Expenses:Dining   595.81 TRY
+  Liabilities:CreditCard
+
+2025-09-27 * "Shell"
+  Expenses:Transport   1336.84 TRY
+  Assets:Bank:Checking
+
+2025-09-26 * "Shell"
+  Expenses:Transport   1034.62 TRY
+  Assets:Bank:Checking
+
+2025-09-12 * "Electric Company" "electricity"
+  Expenses:Utilities   566.04 TRY
+  Assets:Bank:Checking
+
+2025-09-25 * "Credit card payment"
+  Liabilities:CreditCard   9273.48 TRY
+  Assets:Bank:Checking
+
+2025-09-26 * "Transfer to savings"
+  Assets:Bank:Savings   5000.00 TRY
+  Assets:Bank:Checking
+
+2025-09-28 * "Bank" "interest"
+  Assets:Bank:Savings   1033.01 TRY
+  Income:Interest
+
+2025-09-26 * "Decathlon"
+  Expenses:Shopping   1929.18 TRY
+  Liabilities:CreditCard
+
+2025-10-15 price USD 32.49 TRY
+2025-10-01 * "Acme Corp" "salary"
+  Assets:Bank:Checking   42000.00 TRY
+  Income:Salary
+
+2025-10-03 * "Landlord" "rent"
+  Expenses:Rent   14500.00 TRY
+  Assets:Bank:Checking
+
+2025-10-05 * "Loan payment"
+  Liabilities:Loan   4200.00 TRY
+  Assets:Bank:Checking
+
+2025-10-08 * "Netflix"
+  Expenses:Subscriptions   149.99 TRY
+  Liabilities:CreditCard
+
+2025-10-08 * "Spotify"
+  Expenses:Subscriptions   59.99 TRY
+  Liabilities:CreditCard
+
+2025-10-08 * "Fitness Club"
+  Expenses:Subscriptions   899.00 TRY
+  Liabilities:CreditCard
+
+2025-10-24 * "BIM"
+  Expenses:Groceries   394.50 TRY
+  Liabilities:CreditCard
+
+2025-10-05 * "Migros"
+  Expenses:Groceries   378.48 TRY
+  Liabilities:CreditCard
+
+2025-10-15 * "BIM"
+  Expenses:Groceries   769.84 TRY
+  Liabilities:CreditCard
+
+2025-10-20 * "Carrefour"
+  Expenses:Groceries   808.68 TRY
+  Liabilities:CreditCard
+
+2025-10-12 * "BIM"
+  Expenses:Groceries   716.36 TRY
+  Liabilities:CreditCard
+
+2025-10-05 * "Migros"
+  Expenses:Groceries   262.11 TRY
+  Liabilities:CreditCard
+
+2025-10-17 * "Pizza Place"
+  Expenses:Dining   665.48 TRY
+  Liabilities:CreditCard
+
+2025-10-14 * "Kebap House"
+  Expenses:Dining   609.60 TRY
+  Liabilities:CreditCard
+
+2025-10-07 * "Kebap House"
+  Expenses:Dining   310.95 TRY
+  Liabilities:CreditCard
+
+2025-10-17 * "Shell"
+  Expenses:Transport   1234.58 TRY
+  Assets:Bank:Checking
+
+2025-10-11 * "Opet"
+  Expenses:Transport   1081.05 TRY
+  Assets:Bank:Checking
+
+2025-10-27 * "Shell"
+  Expenses:Transport   742.63 TRY
+  Assets:Bank:Checking
+
+2025-10-12 * "Electric Company" "electricity"
+  Expenses:Utilities   930.95 TRY
+  Assets:Bank:Checking
+
+2025-10-25 * "Credit card payment"
+  Liabilities:CreditCard   9338.62 TRY
+  Assets:Bank:Checking
+
+2025-10-26 * "Transfer to savings"
+  Assets:Bank:Savings   5000.00 TRY
+  Assets:Bank:Checking
+
+2025-10-28 * "Bank" "interest"
+  Assets:Bank:Savings   1164.99 TRY
+  Income:Interest
+
+2025-11-15 price USD 33.26 TRY
+2025-11-01 * "Acme Corp" "salary"
+  Assets:Bank:Checking   42000.00 TRY
+  Income:Salary
+
+2025-11-03 * "Landlord" "rent"
+  Expenses:Rent   14500.00 TRY
+  Assets:Bank:Checking
+
+2025-11-05 * "Loan payment"
+  Liabilities:Loan   4200.00 TRY
+  Assets:Bank:Checking
+
+2025-11-08 * "Netflix"
+  Expenses:Subscriptions   149.99 TRY
+  Liabilities:CreditCard
+
+2025-11-08 * "Spotify"
+  Expenses:Subscriptions   59.99 TRY
+  Liabilities:CreditCard
+
+2025-11-08 * "Fitness Club"
+  Expenses:Subscriptions   899.00 TRY
+  Liabilities:CreditCard
+
+2025-11-27 * "BIM"
+  Expenses:Groceries   702.05 TRY
+  Liabilities:CreditCard
+
+2025-11-17 * "Migros"
+  Expenses:Groceries   991.88 TRY
+  Liabilities:CreditCard
+
+2025-11-25 * "BIM"
+  Expenses:Groceries   767.27 TRY
+  Liabilities:CreditCard
+
+2025-11-25 * "BIM"
+  Expenses:Groceries   396.49 TRY
+  Liabilities:CreditCard
+
+2025-11-16 * "Migros"
+  Expenses:Groceries   723.00 TRY
+  Liabilities:CreditCard
+
+2025-11-11 * "Carrefour"
+  Expenses:Groceries   916.63 TRY
+  Liabilities:CreditCard
+
+2025-11-04 * "Migros"
+  Expenses:Groceries   461.22 TRY
+  Liabilities:CreditCard
+
+2025-11-09 * "Migros"
+  Expenses:Groceries   906.42 TRY
+  Liabilities:CreditCard
+
+2025-11-17 * "Carrefour"
+  Expenses:Groceries   727.47 TRY
+  Liabilities:CreditCard
+
+2025-11-15 * "Cafe Nero"
+  Expenses:Dining   498.51 TRY
+  Liabilities:CreditCard
+
+2025-11-17 * "Pizza Place"
+  Expenses:Dining   446.32 TRY
+  Liabilities:CreditCard
+
+2025-11-23 * "Cafe Nero"
+  Expenses:Dining   415.22 TRY
+  Liabilities:CreditCard
+
+2025-11-26 * "Opet"
+  Expenses:Transport   1055.43 TRY
+  Assets:Bank:Checking
+
+2025-11-08 * "Opet"
+  Expenses:Transport   1345.95 TRY
+  Assets:Bank:Checking
+
+2025-11-07 * "Opet"
+  Expenses:Transport   795.99 TRY
+  Assets:Bank:Checking
+
+2025-11-04 * "Opet"
+  Expenses:Transport   1009.48 TRY
+  Assets:Bank:Checking
+
+2025-11-12 * "Electric Company" "electricity"
+  Expenses:Utilities   497.15 TRY
+  Assets:Bank:Checking
+
+2025-11-25 * "Credit card payment"
+  Liabilities:CreditCard   8944.38 TRY
+  Assets:Bank:Checking
+
+2025-11-26 * "Transfer to savings"
+  Assets:Bank:Savings   5000.00 TRY
+  Assets:Bank:Checking
+
+2025-11-28 * "Bank" "interest"
+  Assets:Bank:Savings   929.25 TRY
+  Income:Interest
+
+2025-11-20 * "Buy dollars"
+  Assets:Invest:USD   100.00 USD @ 33.26 TRY
+  Assets:Bank:Checking
+
+2025-12-15 price USD 33.93 TRY
+2025-12-01 * "Acme Corp" "salary"
+  Assets:Bank:Checking   42000.00 TRY
+  Income:Salary
+
+2025-12-03 * "Landlord" "rent"
+  Expenses:Rent   14500.00 TRY
+  Assets:Bank:Checking
+
+2025-12-05 * "Loan payment"
+  Liabilities:Loan   4200.00 TRY
+  Assets:Bank:Checking
+
+2025-12-08 * "Netflix"
+  Expenses:Subscriptions   149.99 TRY
+  Liabilities:CreditCard
+
+2025-12-08 * "Spotify"
+  Expenses:Subscriptions   59.99 TRY
+  Liabilities:CreditCard
+
+2025-12-08 * "Fitness Club"
+  Expenses:Subscriptions   899.00 TRY
+  Liabilities:CreditCard
+
+2025-12-25 * "BIM"
+  Expenses:Groceries   1048.58 TRY
+  Liabilities:CreditCard
+
+2025-12-21 * "A101"
+  Expenses:Groceries   371.53 TRY
+  Liabilities:CreditCard
+
+2025-12-05 * "Carrefour"
+  Expenses:Groceries   436.65 TRY
+  Liabilities:CreditCard
+
+2025-12-04 * "Carrefour"
+  Expenses:Groceries   1002.19 TRY
+  Liabilities:CreditCard
+
+2025-12-06 * "BIM"
+  Expenses:Groceries   387.25 TRY
+  Liabilities:CreditCard
+
+2025-12-14 * "Carrefour"
+  Expenses:Groceries   538.25 TRY
+  Liabilities:CreditCard
+
+2025-12-12 * "Cafe Nero"
+  Expenses:Dining   227.94 TRY
+  Liabilities:CreditCard
+
+2025-12-12 * "Kebap House"
+  Expenses:Dining   355.75 TRY
+  Liabilities:CreditCard
+
+2025-12-15 * "Cafe Nero"
+  Expenses:Dining   545.64 TRY
+  Liabilities:CreditCard
+
+2025-12-13 * "Cafe Nero"
+  Expenses:Dining   449.07 TRY
+  Liabilities:CreditCard
+
+2025-12-17 * "Shell"
+  Expenses:Transport   778.99 TRY
+  Assets:Bank:Checking
+
+2025-12-26 * "Shell"
+  Expenses:Transport   1380.19 TRY
+  Assets:Bank:Checking
+
+2025-12-04 * "Shell"
+  Expenses:Transport   885.89 TRY
+  Assets:Bank:Checking
+
+2025-12-12 * "Electric Company" "electricity"
+  Expenses:Utilities   475.73 TRY
+  Assets:Bank:Checking
+
+2025-12-25 * "Credit card payment"
+  Liabilities:CreditCard   9267.40 TRY
+  Assets:Bank:Checking
+
+2025-12-26 * "Transfer to savings"
+  Assets:Bank:Savings   5000.00 TRY
+  Assets:Bank:Checking
+
+2025-12-28 * "Bank" "interest"
+  Assets:Bank:Savings   1008.18 TRY
+  Income:Interest
+
+2025-12-05 * "Teknosa"
+  Expenses:Shopping   3108.93 TRY
+  Liabilities:CreditCard
+
+2026-01-15 price USD 34.61 TRY
+2026-01-01 * "Acme Corp" "salary"
+  Assets:Bank:Checking   42000.00 TRY
+  Income:Salary
+
+2026-01-03 * "Landlord" "rent"
+  Expenses:Rent   14500.00 TRY
+  Assets:Bank:Checking
+
+2026-01-05 * "Loan payment"
+  Liabilities:Loan   4200.00 TRY
+  Assets:Bank:Checking
+
+2026-01-08 * "Netflix"
+  Expenses:Subscriptions   149.99 TRY
+  Liabilities:CreditCard
+
+2026-01-08 * "Spotify"
+  Expenses:Subscriptions   59.99 TRY
+  Liabilities:CreditCard
+
+2026-01-08 * "Fitness Club"
+  Expenses:Subscriptions   899.00 TRY
+  Liabilities:CreditCard
+
+2026-01-13 * "BIM"
+  Expenses:Groceries   706.11 TRY
+  Liabilities:CreditCard
+
+2026-01-17 * "Carrefour"
+  Expenses:Groceries   845.35 TRY
+  Liabilities:CreditCard
+
+2026-01-03 * "A101"
+  Expenses:Groceries   298.90 TRY
+  Liabilities:CreditCard
+
+2026-01-23 * "BIM"
+  Expenses:Groceries   611.52 TRY
+  Liabilities:CreditCard
+
+2026-01-03 * "A101"
+  Expenses:Groceries   1047.60 TRY
+  Liabilities:CreditCard
+
+2026-01-21 * "Migros"
+  Expenses:Groceries   931.38 TRY
+  Liabilities:CreditCard
+
+2026-01-03 * "BIM"
+  Expenses:Groceries   306.63 TRY
+  Liabilities:CreditCard
+
+2026-01-28 * "Migros"
+  Expenses:Groceries   635.71 TRY
+  Liabilities:CreditCard
+
+2026-01-18 * "Cafe Nero"
+  Expenses:Dining   661.87 TRY
+  Liabilities:CreditCard
+
+2026-01-09 * "Pizza Place"
+  Expenses:Dining   247.20 TRY
+  Liabilities:CreditCard
+
+2026-01-17 * "Pizza Place"
+  Expenses:Dining   303.99 TRY
+  Liabilities:CreditCard
+
+2026-01-04 * "Kebap House"
+  Expenses:Dining   316.19 TRY
+  Liabilities:CreditCard
+
+2026-01-06 * "Kebap House"
+  Expenses:Dining   664.77 TRY
+  Liabilities:CreditCard
+
+2026-01-10 * "Shell"
+  Expenses:Transport   902.97 TRY
+  Assets:Bank:Checking
+
+2026-01-17 * "Shell"
+  Expenses:Transport   889.37 TRY
+  Assets:Bank:Checking
+
+2026-01-26 * "Shell"
+  Expenses:Transport   1396.15 TRY
+  Assets:Bank:Checking
+
+2026-01-02 * "Shell"
+  Expenses:Transport   712.90 TRY
+  Assets:Bank:Checking
+
+2026-01-12 * "Electric Company" "electricity"
+  Expenses:Utilities   778.68 TRY
+  Assets:Bank:Checking
+
+2026-01-25 * "Credit card payment"
+  Liabilities:CreditCard   9386.83 TRY
+  Assets:Bank:Checking
+
+2026-01-26 * "Transfer to savings"
+  Assets:Bank:Savings   5000.00 TRY
+  Assets:Bank:Checking
+
+2026-01-28 * "Bank" "interest"
+  Assets:Bank:Savings   1105.69 TRY
+  Income:Interest
+
+2026-02-15 price USD 34.98 TRY
+2026-02-01 * "Acme Corp" "salary"
+  Assets:Bank:Checking   42000.00 TRY
+  Income:Salary
+
+2026-02-03 * "Landlord" "rent"
+  Expenses:Rent   14500.00 TRY
+  Assets:Bank:Checking
+
+2026-02-05 * "Loan payment"
+  Liabilities:Loan   4200.00 TRY
+  Assets:Bank:Checking
+
+2026-02-08 * "Netflix"
+  Expenses:Subscriptions   149.99 TRY
+  Liabilities:CreditCard
+
+2026-02-08 * "Spotify"
+  Expenses:Subscriptions   59.99 TRY
+  Liabilities:CreditCard
+
+2026-02-08 * "Fitness Club"
+  Expenses:Subscriptions   899.00 TRY
+  Liabilities:CreditCard
+
+2026-02-04 * "Carrefour"
+  Expenses:Groceries   808.03 TRY
+  Liabilities:CreditCard
+
+2026-02-18 * "Carrefour"
+  Expenses:Groceries   1074.77 TRY
+  Liabilities:CreditCard
+
+2026-02-10 * "BIM"
+  Expenses:Groceries   1085.07 TRY
+  Liabilities:CreditCard
+
+2026-02-11 * "BIM"
+  Expenses:Groceries   957.44 TRY
+  Liabilities:CreditCard
+
+2026-02-23 * "BIM"
+  Expenses:Groceries   593.99 TRY
+  Liabilities:CreditCard
+
+2026-02-12 * "Migros"
+  Expenses:Groceries   961.44 TRY
+  Liabilities:CreditCard
+
+2026-02-01 * "Migros"
+  Expenses:Groceries   781.63 TRY
+  Liabilities:CreditCard
+
+2026-02-09 * "Carrefour"
+  Expenses:Groceries   388.76 TRY
+  Liabilities:CreditCard
+
+2026-02-03 * "Carrefour"
+  Expenses:Groceries   989.96 TRY
+  Liabilities:CreditCard
+
+2026-02-20 * "Kebap House"
+  Expenses:Dining   540.20 TRY
+  Liabilities:CreditCard
+
+2026-02-02 * "Cafe Nero"
+  Expenses:Dining   276.38 TRY
+  Liabilities:CreditCard
+
+2026-02-09 * "Cafe Nero"
+  Expenses:Dining   181.88 TRY
+  Liabilities:CreditCard
+
+2026-02-12 * "Cafe Nero"
+  Expenses:Dining   685.76 TRY
+  Liabilities:CreditCard
+
+2026-02-18 * "Cafe Nero"
+  Expenses:Dining   307.11 TRY
+  Liabilities:CreditCard
+
+2026-02-07 * "Opet"
+  Expenses:Transport   828.07 TRY
+  Assets:Bank:Checking
+
+2026-02-11 * "Opet"
+  Expenses:Transport   758.72 TRY
+  Assets:Bank:Checking
+
+2026-02-09 * "Shell"
+  Expenses:Transport   873.73 TRY
+  Assets:Bank:Checking
+
+2026-02-12 * "Electric Company" "electricity"
+  Expenses:Utilities   954.55 TRY
+  Assets:Bank:Checking
+
+2026-02-25 * "Credit card payment"
+  Liabilities:CreditCard   8854.51 TRY
+  Assets:Bank:Checking
+
+2026-02-26 * "Transfer to savings"
+  Assets:Bank:Savings   5000.00 TRY
+  Assets:Bank:Checking
+
+2026-02-28 * "Bank" "interest"
+  Assets:Bank:Savings   1226.82 TRY
+  Income:Interest
+
+2026-03-15 price USD 35.28 TRY
+2026-03-01 * "Acme Corp" "salary"
+  Assets:Bank:Checking   42000.00 TRY
+  Income:Salary
+
+2026-03-03 * "Landlord" "rent"
+  Expenses:Rent   14500.00 TRY
+  Assets:Bank:Checking
+
+2026-03-05 * "Loan payment"
+  Liabilities:Loan   4200.00 TRY
+  Assets:Bank:Checking
+
+2026-03-08 * "Netflix"
+  Expenses:Subscriptions   149.99 TRY
+  Liabilities:CreditCard
+
+2026-03-08 * "Spotify"
+  Expenses:Subscriptions   59.99 TRY
+  Liabilities:CreditCard
+
+2026-03-08 * "Fitness Club"
+  Expenses:Subscriptions   899.00 TRY
+  Liabilities:CreditCard
+
+2026-03-13 * "Migros"
+  Expenses:Groceries   504.70 TRY
+  Liabilities:CreditCard
+
+2026-03-21 * "BIM"
+  Expenses:Groceries   321.81 TRY
+  Liabilities:CreditCard
+
+2026-03-17 * "BIM"
+  Expenses:Groceries   808.91 TRY
+  Liabilities:CreditCard
+
+2026-03-23 * "Carrefour"
+  Expenses:Groceries   899.66 TRY
+  Liabilities:CreditCard
+
+2026-03-24 * "Carrefour"
+  Expenses:Groceries   377.04 TRY
+  Liabilities:CreditCard
+
+2026-03-24 * "BIM"
+  Expenses:Groceries   287.22 TRY
+  Liabilities:CreditCard
+
+2026-03-24 * "Pizza Place"
+  Expenses:Dining   602.35 TRY
+  Liabilities:CreditCard
+
+2026-03-05 * "Pizza Place"
+  Expenses:Dining   571.49 TRY
+  Liabilities:CreditCard
+
+2026-03-19 * "Kebap House"
+  Expenses:Dining   609.73 TRY
+  Liabilities:CreditCard
+
+2026-03-19 * "Pizza Place"
+  Expenses:Dining   535.11 TRY
+  Liabilities:CreditCard
+
+2026-03-23 * "Pizza Place"
+  Expenses:Dining   299.57 TRY
+  Liabilities:CreditCard
+
+2026-03-01 * "Kebap House"
+  Expenses:Dining   249.21 TRY
+  Liabilities:CreditCard
+
+2026-03-04 * "Opet"
+  Expenses:Transport   1285.07 TRY
+  Assets:Bank:Checking
+
+2026-03-18 * "Shell"
+  Expenses:Transport   1139.44 TRY
+  Assets:Bank:Checking
+
+2026-03-21 * "Shell"
+  Expenses:Transport   1042.51 TRY
+  Assets:Bank:Checking
+
+2026-03-12 * "Electric Company" "electricity"
+  Expenses:Utilities   452.15 TRY
+  Assets:Bank:Checking
+
+2026-03-25 * "Credit card payment"
+  Liabilities:CreditCard   9278.62 TRY
+  Assets:Bank:Checking
+
+2026-03-26 * "Transfer to savings"
+  Assets:Bank:Savings   5000.00 TRY
+  Assets:Bank:Checking
+
+2026-03-28 * "Bank" "interest"
+  Assets:Bank:Savings   1199.31 TRY
+  Income:Interest
+
+2026-03-20 * "Buy dollars"
+  Assets:Invest:USD   100.00 USD @ 35.28 TRY
+  Assets:Bank:Checking
+
+2026-03-17 * "Decathlon"
+  Expenses:Shopping   1139.05 TRY
+  Liabilities:CreditCard
+
+2026-04-15 price USD 35.85 TRY
+2026-04-01 * "Acme Corp" "salary"
+  Assets:Bank:Checking   42000.00 TRY
+  Income:Salary
+
+2026-04-03 * "Landlord" "rent"
+  Expenses:Rent   14500.00 TRY
+  Assets:Bank:Checking
+
+2026-04-05 * "Loan payment"
+  Liabilities:Loan   4200.00 TRY
+  Assets:Bank:Checking
+
+2026-04-08 * "Netflix"
+  Expenses:Subscriptions   149.99 TRY
+  Liabilities:CreditCard
+
+2026-04-08 * "Spotify"
+  Expenses:Subscriptions   59.99 TRY
+  Liabilities:CreditCard
+
+2026-04-08 * "Fitness Club"
+  Expenses:Subscriptions   899.00 TRY
+  Liabilities:CreditCard
+
+2026-04-09 * "Migros"
+  Expenses:Groceries   969.21 TRY
+  Liabilities:CreditCard
+
+2026-04-08 * "BIM"
+  Expenses:Groceries   446.13 TRY
+  Liabilities:CreditCard
+
+2026-04-21 * "Carrefour"
+  Expenses:Groceries   669.86 TRY
+  Liabilities:CreditCard
+
+2026-04-13 * "Migros"
+  Expenses:Groceries   657.16 TRY
+  Liabilities:CreditCard
+
+2026-04-22 * "A101"
+  Expenses:Groceries   901.92 TRY
+  Liabilities:CreditCard
+
+2026-04-20 * "BIM"
+  Expenses:Groceries   315.85 TRY
+  Liabilities:CreditCard
+
+2026-04-05 * "A101"
+  Expenses:Groceries   465.85 TRY
+  Liabilities:CreditCard
+
+2026-04-24 * "A101"
+  Expenses:Groceries   777.98 TRY
+  Liabilities:CreditCard
+
+2026-04-05 * "Migros"
+  Expenses:Groceries   660.06 TRY
+  Liabilities:CreditCard
+
+2026-04-09 * "Pizza Place"
+  Expenses:Dining   231.75 TRY
+  Liabilities:CreditCard
+
+2026-04-07 * "Pizza Place"
+  Expenses:Dining   434.60 TRY
+  Liabilities:CreditCard
+
+2026-04-23 * "Pizza Place"
+  Expenses:Dining   328.48 TRY
+  Liabilities:CreditCard
+
+2026-04-15 * "Cafe Nero"
+  Expenses:Dining   578.93 TRY
+  Liabilities:CreditCard
+
+2026-04-18 * "Kebap House"
+  Expenses:Dining   342.07 TRY
+  Liabilities:CreditCard
+
+2026-04-03 * "Cafe Nero"
+  Expenses:Dining   189.10 TRY
+  Liabilities:CreditCard
+
+2026-04-03 * "Opet"
+  Expenses:Transport   1395.78 TRY
+  Assets:Bank:Checking
+
+2026-04-13 * "Shell"
+  Expenses:Transport   1341.59 TRY
+  Assets:Bank:Checking
+
+2026-04-07 * "Shell"
+  Expenses:Transport   1107.03 TRY
+  Assets:Bank:Checking
+
+2026-04-12 * "Electric Company" "electricity"
+  Expenses:Utilities   542.13 TRY
+  Assets:Bank:Checking
+
+2026-04-25 * "Credit card payment"
+  Liabilities:CreditCard   9114.44 TRY
+  Assets:Bank:Checking
+
+2026-04-26 * "Transfer to savings"
+  Assets:Bank:Savings   5000.00 TRY
+  Assets:Bank:Checking
+
+2026-04-28 * "Bank" "interest"
+  Assets:Bank:Savings   1281.10 TRY
+  Income:Interest
+
+2026-05-15 price USD 36.14 TRY
+2026-05-01 * "Acme Corp" "salary"
+  Assets:Bank:Checking   42000.00 TRY
+  Income:Salary
+
+2026-05-03 * "Landlord" "rent"
+  Expenses:Rent   14500.00 TRY
+  Assets:Bank:Checking
+
+2026-05-05 * "Loan payment"
+  Liabilities:Loan   4200.00 TRY
+  Assets:Bank:Checking
+
+2026-05-08 * "Netflix"
+  Expenses:Subscriptions   149.99 TRY
+  Liabilities:CreditCard
+
+2026-05-08 * "Spotify"
+  Expenses:Subscriptions   59.99 TRY
+  Liabilities:CreditCard
+
+2026-05-08 * "Fitness Club"
+  Expenses:Subscriptions   899.00 TRY
+  Liabilities:CreditCard
+
+2026-05-04 * "A101"
+  Expenses:Groceries   446.68 TRY
+  Liabilities:CreditCard
+
+2026-05-16 * "Carrefour"
+  Expenses:Groceries   271.11 TRY
+  Liabilities:CreditCard
+
+2026-05-01 * "Carrefour"
+  Expenses:Groceries   829.35 TRY
+  Liabilities:CreditCard
+
+2026-05-13 * "A101"
+  Expenses:Groceries   868.11 TRY
+  Liabilities:CreditCard
+
+2026-05-14 * "A101"
+  Expenses:Groceries   569.69 TRY
+  Liabilities:CreditCard
+
+2026-05-04 * "A101"
+  Expenses:Groceries   251.48 TRY
+  Liabilities:CreditCard
+
+2026-05-25 * "A101"
+  Expenses:Groceries   963.24 TRY
+  Liabilities:CreditCard
+
+2026-05-04 * "BIM"
+  Expenses:Groceries   856.07 TRY
+  Liabilities:CreditCard
+
+2026-05-09 * "Cafe Nero"
+  Expenses:Dining   213.79 TRY
+  Liabilities:CreditCard
+
+2026-05-13 * "Pizza Place"
+  Expenses:Dining   219.73 TRY
+  Liabilities:CreditCard
+
+2026-05-14 * "Cafe Nero"
+  Expenses:Dining   624.21 TRY
+  Liabilities:CreditCard
+
+2026-05-09 * "Kebap House"
+  Expenses:Dining   206.84 TRY
+  Liabilities:CreditCard
+
+2026-05-22 * "Cafe Nero"
+  Expenses:Dining   510.18 TRY
+  Liabilities:CreditCard
+
+2026-05-08 * "Opet"
+  Expenses:Transport   1005.37 TRY
+  Assets:Bank:Checking
+
+2026-05-11 * "Shell"
+  Expenses:Transport   1241.23 TRY
+  Assets:Bank:Checking
+
+2026-05-12 * "Electric Company" "electricity"
+  Expenses:Utilities   960.34 TRY
+  Assets:Bank:Checking
+
+2026-05-25 * "Credit card payment"
+  Liabilities:CreditCard   9056.65 TRY
+  Assets:Bank:Checking
+
+2026-05-26 * "Transfer to savings"
+  Assets:Bank:Savings   5000.00 TRY
+  Assets:Bank:Checking
+
+2026-05-28 * "Bank" "interest"
+  Assets:Bank:Savings   911.60 TRY
+  Income:Interest
+
+2026-06-15 price USD 36.87 TRY
+2026-06-01 * "Acme Corp" "salary"
+  Assets:Bank:Checking   42000.00 TRY
+  Income:Salary
+
+2026-06-03 * "Landlord" "rent"
+  Expenses:Rent   14500.00 TRY
+  Assets:Bank:Checking
+
+2026-06-05 * "Loan payment"
+  Liabilities:Loan   4200.00 TRY
+  Assets:Bank:Checking
+
+2026-06-08 * "Netflix"
+  Expenses:Subscriptions   149.99 TRY
+  Liabilities:CreditCard
+
+2026-06-08 * "Spotify"
+  Expenses:Subscriptions   59.99 TRY
+  Liabilities:CreditCard
+
+2026-06-08 * "Fitness Club"
+  Expenses:Subscriptions   899.00 TRY
+  Liabilities:CreditCard
+
+2026-06-18 * "BIM"
+  Expenses:Groceries   861.64 TRY
+  Liabilities:CreditCard
+
+2026-06-02 * "Carrefour"
+  Expenses:Groceries   633.23 TRY
+  Liabilities:CreditCard
+
+2026-06-25 * "BIM"
+  Expenses:Groceries   797.82 TRY
+  Liabilities:CreditCard
+
+2026-06-10 * "Carrefour"
+  Expenses:Groceries   291.63 TRY
+  Liabilities:CreditCard
+
+2026-06-18 * "BIM"
+  Expenses:Groceries   395.15 TRY
+  Liabilities:CreditCard
+
+2026-06-14 * "A101"
+  Expenses:Groceries   489.48 TRY
+  Liabilities:CreditCard
+
+2026-06-09 * "A101"
+  Expenses:Groceries   595.28 TRY
+  Liabilities:CreditCard
+
+2026-06-08 * "A101"
+  Expenses:Groceries   660.70 TRY
+  Liabilities:CreditCard
+
+2026-06-22 * "Carrefour"
+  Expenses:Groceries   351.78 TRY
+  Liabilities:CreditCard
+
+2026-06-03 * "Kebap House"
+  Expenses:Dining   440.31 TRY
+  Liabilities:CreditCard
+
+2026-06-26 * "Cafe Nero"
+  Expenses:Dining   466.20 TRY
+  Liabilities:CreditCard
+
+2026-06-15 * "Cafe Nero"
+  Expenses:Dining   698.17 TRY
+  Liabilities:CreditCard
+
+2026-06-15 * "Cafe Nero"
+  Expenses:Dining   252.59 TRY
+  Liabilities:CreditCard
+
+2026-06-08 * "Shell"
+  Expenses:Transport   822.29 TRY
+  Assets:Bank:Checking
+
+2026-06-18 * "Shell"
+  Expenses:Transport   923.50 TRY
+  Assets:Bank:Checking
+
+2026-06-12 * "Electric Company" "electricity"
+  Expenses:Utilities   689.40 TRY
+  Assets:Bank:Checking
+
+2026-06-25 * "Credit card payment"
+  Liabilities:CreditCard   9285.62 TRY
+  Assets:Bank:Checking
+
+2026-06-26 * "Transfer to savings"
+  Assets:Bank:Savings   5000.00 TRY
+  Assets:Bank:Checking
+
+2026-06-28 * "Bank" "interest"
+  Assets:Bank:Savings   980.86 TRY
+  Income:Interest
+
+2026-06-01 * "Decathlon"
+  Expenses:Shopping   3163.60 TRY
+  Liabilities:CreditCard
+
+2026-07-15 price USD 37.34 TRY
+2026-07-01 * "Acme Corp" "salary"
+  Assets:Bank:Checking   42000.00 TRY
+  Income:Salary
+
+2026-07-03 * "Landlord" "rent"
+  Expenses:Rent   14500.00 TRY
+  Assets:Bank:Checking
+
+2026-07-05 * "Loan payment"
+  Liabilities:Loan   4200.00 TRY
+  Assets:Bank:Checking
+
+2026-07-08 * "Netflix"
+  Expenses:Subscriptions   149.99 TRY
+  Liabilities:CreditCard
+
+2026-07-08 * "Spotify"
+  Expenses:Subscriptions   59.99 TRY
+  Liabilities:CreditCard
+
+2026-07-08 * "Fitness Club"
+  Expenses:Subscriptions   899.00 TRY
+  Liabilities:CreditCard
+
+2026-07-13 * "A101"
+  Expenses:Groceries   537.47 TRY
+  Liabilities:CreditCard
+
+2026-07-02 * "Carrefour"
+  Expenses:Groceries   485.89 TRY
+  Liabilities:CreditCard
+
+2026-07-12 * "BIM"
+  Expenses:Groceries   833.74 TRY
+  Liabilities:CreditCard
+
+2026-07-17 * "BIM"
+  Expenses:Groceries   328.71 TRY
+  Liabilities:CreditCard
+
+2026-07-08 * "Carrefour"
+  Expenses:Groceries   589.79 TRY
+  Liabilities:CreditCard
+
+2026-07-15 * "Carrefour"
+  Expenses:Groceries   1060.85 TRY
+  Liabilities:CreditCard
+
+2026-07-28 * "Migros"
+  Expenses:Groceries   358.16 TRY
+  Liabilities:CreditCard
+
+2026-07-23 * "Cafe Nero"
+  Expenses:Dining   683.51 TRY
+  Liabilities:CreditCard
+
+2026-07-16 * "Kebap House"
+  Expenses:Dining   218.03 TRY
+  Liabilities:CreditCard
+
+2026-07-27 * "Pizza Place"
+  Expenses:Dining   624.84 TRY
+  Liabilities:CreditCard
+
+2026-07-15 * "Kebap House"
+  Expenses:Dining   587.22 TRY
+  Liabilities:CreditCard
+
+2026-07-08 * "Kebap House"
+  Expenses:Dining   259.08 TRY
+  Liabilities:CreditCard
+
+2026-07-22 * "Kebap House"
+  Expenses:Dining   669.58 TRY
+  Liabilities:CreditCard
+
+2026-07-23 * "Opet"
+  Expenses:Transport   759.50 TRY
+  Assets:Bank:Checking
+
+2026-07-25 * "Shell"
+  Expenses:Transport   700.96 TRY
+  Assets:Bank:Checking
+
+2026-07-05 * "Shell"
+  Expenses:Transport   1098.57 TRY
+  Assets:Bank:Checking
+
+2026-07-02 * "Opet"
+  Expenses:Transport   1373.70 TRY
+  Assets:Bank:Checking
+
+2026-07-12 * "Electric Company" "electricity"
+  Expenses:Utilities   857.21 TRY
+  Assets:Bank:Checking
+
+2026-07-25 * "Credit card payment"
+  Liabilities:CreditCard   9116.95 TRY
+  Assets:Bank:Checking
+
+2026-07-26 * "Transfer to savings"
+  Assets:Bank:Savings   5000.00 TRY
+  Assets:Bank:Checking
+
+2026-07-28 * "Bank" "interest"
+  Assets:Bank:Savings   1074.97 TRY
+  Income:Interest
+
+2026-07-20 * "Buy dollars"
+  Assets:Invest:USD   100.00 USD @ 37.34 TRY
+  Assets:Bank:Checking
+
+2026-08-15 price USD 38.07 TRY
+2026-08-01 * "Acme Corp" "salary"
+  Assets:Bank:Checking   42000.00 TRY
+  Income:Salary
+
+2026-08-03 * "Landlord" "rent"
+  Expenses:Rent   14500.00 TRY
+  Assets:Bank:Checking
+
+2026-08-05 * "Loan payment"
+  Liabilities:Loan   4200.00 TRY
+  Assets:Bank:Checking
+
+2026-08-08 * "Netflix"
+  Expenses:Subscriptions   189.99 TRY
+  Liabilities:CreditCard
+
+2026-08-08 * "Spotify"
+  Expenses:Subscriptions   59.99 TRY
+  Liabilities:CreditCard
+
+2026-08-08 * "Fitness Club"
+  Expenses:Subscriptions   899.00 TRY
+  Liabilities:CreditCard
+
+2026-08-03 * "A101"
+  Expenses:Groceries   695.77 TRY
+  Liabilities:CreditCard
+
+2026-08-19 * "BIM"
+  Expenses:Groceries   579.87 TRY
+  Liabilities:CreditCard
+
+2026-08-08 * "Migros"
+  Expenses:Groceries   258.89 TRY
+  Liabilities:CreditCard
+
+2026-08-10 * "Carrefour"
+  Expenses:Groceries   486.81 TRY
+  Liabilities:CreditCard
+
+2026-08-11 * "BIM"
+  Expenses:Groceries   654.01 TRY
+  Liabilities:CreditCard
+
+2026-08-08 * "BIM"
+  Expenses:Groceries   274.89 TRY
+  Liabilities:CreditCard
+
+2026-08-23 * "Pizza Place"
+  Expenses:Dining   339.85 TRY
+  Liabilities:CreditCard
+
+2026-08-01 * "Kebap House"
+  Expenses:Dining   439.12 TRY
+  Liabilities:CreditCard
+
+2026-08-22 * "Pizza Place"
+  Expenses:Dining   398.41 TRY
+  Liabilities:CreditCard
+
+2026-08-09 * "Kebap House"
+  Expenses:Dining   527.02 TRY
+  Liabilities:CreditCard
+
+2026-08-12 * "Kebap House"
+  Expenses:Dining   436.33 TRY
+  Liabilities:CreditCard
+
+2026-08-23 * "Cafe Nero"
+  Expenses:Dining   553.53 TRY
+  Liabilities:CreditCard
+
+2026-08-22 * "Opet"
+  Expenses:Transport   838.66 TRY
+  Assets:Bank:Checking
+
+2026-08-26 * "Opet"
+  Expenses:Transport   1217.39 TRY
+  Assets:Bank:Checking
+
+2026-08-17 * "Shell"
+  Expenses:Transport   843.65 TRY
+  Assets:Bank:Checking
+
+2026-08-12 * "Electric Company" "electricity"
+  Expenses:Utilities   1080.41 TRY
+  Assets:Bank:Checking
+
+2026-08-25 * "Credit card payment"
+  Liabilities:CreditCard   8987.03 TRY
+  Assets:Bank:Checking
+
+2026-08-26 * "Transfer to savings"
+  Assets:Bank:Savings   5000.00 TRY
+  Assets:Bank:Checking
+
+2026-08-28 * "Bank" "interest"
+  Assets:Bank:Savings   1228.00 TRY
+  Income:Interest
+
+2026-09-15 price USD 38.44 TRY
+2026-09-01 * "Acme Corp" "salary"
+  Assets:Bank:Checking   42000.00 TRY
+  Income:Salary
+
+2026-09-03 * "Landlord" "rent"
+  Expenses:Rent   14500.00 TRY
+  Assets:Bank:Checking
+
+2026-09-05 * "Loan payment"
+  Liabilities:Loan   4200.00 TRY
+  Assets:Bank:Checking
+
+2026-09-08 * "Netflix"
+  Expenses:Subscriptions   189.99 TRY
+  Liabilities:CreditCard
+
+2026-09-08 * "Spotify"
+  Expenses:Subscriptions   59.99 TRY
+  Liabilities:CreditCard
+
+2026-09-08 * "Fitness Club"
+  Expenses:Subscriptions   899.00 TRY
+  Liabilities:CreditCard
+
+2026-09-09 * "A101"
+  Expenses:Groceries   342.66 TRY
+  Liabilities:CreditCard
+
+2026-09-20 * "Carrefour"
+  Expenses:Groceries   768.58 TRY
+  Liabilities:CreditCard
+
+2026-09-08 * "Carrefour"
+  Expenses:Groceries   604.47 TRY
+  Liabilities:CreditCard
+
+2026-09-22 * "Migros"
+  Expenses:Groceries   1056.45 TRY
+  Liabilities:CreditCard
+
+2026-09-05 * "Carrefour"
+  Expenses:Groceries   296.20 TRY
+  Liabilities:CreditCard
+
+2026-09-01 * "BIM"
+  Expenses:Groceries   603.08 TRY
+  Liabilities:CreditCard
+
+2026-09-23 * "Migros"
+  Expenses:Groceries   406.49 TRY
+  Liabilities:CreditCard
+
+2026-09-23 * "Cafe Nero"
+  Expenses:Dining   561.02 TRY
+  Liabilities:CreditCard
+
+2026-09-03 * "Kebap House"
+  Expenses:Dining   351.21 TRY
+  Liabilities:CreditCard
+
+2026-09-06 * "Pizza Place"
+  Expenses:Dining   666.66 TRY
+  Liabilities:CreditCard
+
+2026-09-24 * "Cafe Nero"
+  Expenses:Dining   196.58 TRY
+  Liabilities:CreditCard
+
+2026-09-22 * "Pizza Place"
+  Expenses:Dining   376.88 TRY
+  Liabilities:CreditCard
+
+2026-09-12 * "Cafe Nero"
+  Expenses:Dining   410.07 TRY
+  Liabilities:CreditCard
+
+2026-09-01 * "Shell"
+  Expenses:Transport   895.86 TRY
+  Assets:Bank:Checking
+
+2026-09-12 * "Opet"
+  Expenses:Transport   1368.86 TRY
+  Assets:Bank:Checking
+
+2026-09-12 * "Electric Company" "electricity"
+  Expenses:Utilities   530.41 TRY
+  Assets:Bank:Checking
+
+2026-09-25 * "Credit card payment"
+  Liabilities:CreditCard   9378.56 TRY
+  Assets:Bank:Checking
+
+2026-09-26 * "Transfer to savings"
+  Assets:Bank:Savings   5000.00 TRY
+  Assets:Bank:Checking
+
+2026-09-28 * "Bank" "interest"
+  Assets:Bank:Savings   982.96 TRY
+  Income:Interest
+
+2026-09-12 * "Teknosa"
+  Expenses:Shopping   3037.22 TRY
+  Liabilities:CreditCard
+
+2026-10-15 price USD 38.94 TRY
+2026-10-01 * "Acme Corp" "salary"
+  Assets:Bank:Checking   42000.00 TRY
+  Income:Salary
+
+2026-10-03 * "Landlord" "rent"
+  Expenses:Rent   14500.00 TRY
+  Assets:Bank:Checking
+
+2026-10-05 * "Loan payment"
+  Liabilities:Loan   4200.00 TRY
+  Assets:Bank:Checking
+
+2026-10-08 * "Netflix"
+  Expenses:Subscriptions   189.99 TRY
+  Liabilities:CreditCard
+
+2026-10-08 * "Spotify"
+  Expenses:Subscriptions   59.99 TRY
+  Liabilities:CreditCard
+
+2026-10-08 * "Fitness Club"
+  Expenses:Subscriptions   899.00 TRY
+  Liabilities:CreditCard
+
+2026-10-23 * "Carrefour"
+  Expenses:Groceries   416.36 TRY
+  Liabilities:CreditCard
+
+2026-10-18 * "Carrefour"
+  Expenses:Groceries   414.07 TRY
+  Liabilities:CreditCard
+
+2026-10-12 * "Carrefour"
+  Expenses:Groceries   275.74 TRY
+  Liabilities:CreditCard
+
+2026-10-14 * "BIM"
+  Expenses:Groceries   940.05 TRY
+  Liabilities:CreditCard
+
+2026-10-25 * "Carrefour"
+  Expenses:Groceries   284.55 TRY
+  Liabilities:CreditCard
+
+2026-10-02 * "Carrefour"
+  Expenses:Groceries   303.19 TRY
+  Liabilities:CreditCard
+
+2026-10-09 * "Kebap House"
+  Expenses:Dining   568.59 TRY
+  Liabilities:CreditCard
+
+2026-10-20 * "Cafe Nero"
+  Expenses:Dining   368.75 TRY
+  Liabilities:CreditCard
+
+2026-10-11 * "Pizza Place"
+  Expenses:Dining   202.66 TRY
+  Liabilities:CreditCard
+
+2026-10-23 * "Opet"
+  Expenses:Transport   1346.96 TRY
+  Assets:Bank:Checking
+
+2026-10-10 * "Shell"
+  Expenses:Transport   1205.10 TRY
+  Assets:Bank:Checking
+
+2026-10-20 * "Shell"
+  Expenses:Transport   716.98 TRY
+  Assets:Bank:Checking
+
+2026-10-08 * "Shell"
+  Expenses:Transport   1032.63 TRY
+  Assets:Bank:Checking
+
+2026-10-12 * "Electric Company" "electricity"
+  Expenses:Utilities   1071.91 TRY
+  Assets:Bank:Checking
+
+2026-10-25 * "Credit card payment"
+  Liabilities:CreditCard   9372.35 TRY
+  Assets:Bank:Checking
+
+2026-10-26 * "Transfer to savings"
+  Assets:Bank:Savings   5000.00 TRY
+  Assets:Bank:Checking
+
+2026-10-28 * "Bank" "interest"
+  Assets:Bank:Savings   1054.61 TRY
+  Income:Interest
+
+2026-10-10 * "Teknosa" "laptop bag"
+  Expenses:Shopping   24990.00 TRY
+  Liabilities:CreditCard
+
+2026-10-10 * "Shell"
+  Expenses:Transport   1111.00 TRY
+  Assets:Bank:Checking
+
+2026-10-11 * "Shell"
+  Expenses:Transport   1111.00 TRY
+  Assets:Bank:Checking
+
