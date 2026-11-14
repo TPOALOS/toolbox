@@ -68,3 +68,7 @@ python3 -m unittest -v
 ## License
 
 MIT (c) TPOALOS
+
+---
+
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [mailtriage](https://github.com/TPOALOS/mailtriage) · [urlcheck](https://github.com/TPOALOS/urlcheck) · [pathaudit](https://github.com/TPOALOS/pathaudit) · [all 51 tools](https://tpoalos.github.io)
