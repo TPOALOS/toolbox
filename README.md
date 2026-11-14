@@ -170,3 +170,7 @@ All test data is synthetic.
 ## License
 
 MIT. pocketledger is a bookkeeping and planning aid, not tax, legal or investment advice.
+
+---
+
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [hostguard](https://github.com/TPOALOS/hostguard) · [portlens](https://github.com/TPOALOS/portlens) · [pcaplens](https://github.com/TPOALOS/pcaplens) · [all 51 tools](https://tpoalos.github.io)
