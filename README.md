@@ -66,3 +66,7 @@ python3 -m unittest -v
 ## License
 
 MIT (c) TPOALOS
+
+---
+
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [sshkey-audit](https://github.com/TPOALOS/sshkey-audit) · [authlog-summary](https://github.com/TPOALOS/authlog-summary) · [fimcheck](https://github.com/TPOALOS/fimcheck) · [all 51 tools](https://tpoalos.github.io)
