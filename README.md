@@ -60,3 +60,7 @@ python3 -m unittest -v
 ## License
 
 MIT (c) TPOALOS
+
+---
+
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [logscrub](https://github.com/TPOALOS/logscrub) · [shellhist-scrub](https://github.com/TPOALOS/shellhist-scrub) · [envdrift](https://github.com/TPOALOS/envdrift) · [all 51 tools](https://tpoalos.github.io)
