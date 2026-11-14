@@ -92,3 +92,7 @@ python3 -m unittest -v
 ## License
 
 MIT (c) TPOALOS
+
+---
+
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [sudoers-audit](https://github.com/TPOALOS/sudoers-audit) · [listenwatch](https://github.com/TPOALOS/listenwatch) · [sshcfg-audit](https://github.com/TPOALOS/sshcfg-audit) · [all 51 tools](https://tpoalos.github.io)
