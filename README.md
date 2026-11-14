@@ -80,3 +80,7 @@ Exit codes: `0` clean, `1` findings at or above `--fail-on`, `2` usage or input 
 - Presentation-format escapes (`\DDD`) are kept as text, not decoded. Extremely unusual BIND syntax may be reported as a syntax problem.
 - SPF is checked only for presence, duplicates and `+all`; includes, lookup counts and syntax are not evaluated. DMARC policy strength is not judged.
 - Tested with synthetic zones only.
+
+---
+
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [planguard](https://github.com/TPOALOS/planguard) · [iamlint](https://github.com/TPOALOS/iamlint) · [apispec-lint](https://github.com/TPOALOS/apispec-lint) · [all 61 tools](https://tpoalos.github.io)
