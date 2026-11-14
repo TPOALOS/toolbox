@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "csvguard"
+version = "1.0.0"
+description = "Scan CSV/TSV files for spreadsheet formula injection and write a neutralised copy. Never overwrites the input. No dependencies."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "TPOALOS"}]
+keywords = ["csv", "csv-injection", "formula-injection", "spreadsheet", "security"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+
+[project.urls]
+Homepage = "https://github.com/TPOALOS/csvguard"
+
+[project.scripts]
+csvguard = "csvguard:main"
+
+[tool.setuptools]
+py-modules = ["csvguard"]
