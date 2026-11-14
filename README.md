@@ -62,3 +62,7 @@ python3 -m unittest -v
 ## License
 
 MIT (c) TPOALOS
+
+---
+
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [certwatch](https://github.com/TPOALOS/certwatch) · [cronnext](https://github.com/TPOALOS/cronnext) · [dupefind](https://github.com/TPOALOS/dupefind) · [all 51 tools](https://tpoalos.github.io)
