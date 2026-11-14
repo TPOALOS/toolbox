@@ -93,3 +93,7 @@ All archives in the tests are built in memory or in a temp folder from `zipfile`
 ## License
 
 MIT (c) TPOALOS
+
+---
+
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [csvguard](https://github.com/TPOALOS/csvguard) · [trojansrc](https://github.com/TPOALOS/trojansrc) · [all 51 tools](https://tpoalos.github.io)
