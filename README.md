@@ -78,3 +78,7 @@ Exit codes: `0` clean, `1` findings at or above `--fail-on`, `2` usage or input 
 - External `$ref`s are not followed, so findings inside referenced files are missed.
 - Does not check CORS, TLS configuration of the real servers, or anything about the running API.
 - Tested with synthetic specs only.
+
+---
+
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [zonelint](https://github.com/TPOALOS/zonelint) · [planguard](https://github.com/TPOALOS/planguard) · [iamlint](https://github.com/TPOALOS/iamlint) · [all 61 tools](https://tpoalos.github.io)
