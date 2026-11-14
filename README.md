@@ -98,3 +98,7 @@ All test data is synthetic and built in a temp folder.
 ## License
 
 MIT (c) TPOALOS
+
+---
+
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [trojansrc](https://github.com/TPOALOS/trojansrc) · [zipcheck](https://github.com/TPOALOS/zipcheck) · [all 51 tools](https://tpoalos.github.io)
