@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zipcheck"
+version = "1.0.0"
+description = "Inspect zip/tar archives for zip-slip, hostile links, special files, setuid bits and decompression bombs without extracting anything. No dependencies."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "TPOALOS"}]
+keywords = ["zip", "tar", "zip-slip", "path-traversal", "archive", "security"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+
+[project.urls]
+Homepage = "https://github.com/TPOALOS/zipcheck"
+
+[project.scripts]
+zipcheck = "zipcheck:main"
+
+[tool.setuptools]
+py-modules = ["zipcheck"]
