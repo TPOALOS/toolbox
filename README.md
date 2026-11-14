@@ -81,3 +81,7 @@ python3 -m unittest -v
 ```
 
 Synthetic data only. MIT licence.
+
+---
+
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [nginxcheck](https://github.com/TPOALOS/nginxcheck) · [cookiecheck](https://github.com/TPOALOS/cookiecheck) · [mailauth-lint](https://github.com/TPOALOS/mailauth-lint) · [all 51 tools](https://tpoalos.github.io)
