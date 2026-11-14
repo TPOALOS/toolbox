@@ -106,3 +106,7 @@ python3 -m unittest -v
 ```
 
 MIT licensed.
+
+---
+
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [signcheck](https://github.com/TPOALOS/signcheck) · [repolint](https://github.com/TPOALOS/repolint) · [gha-audit](https://github.com/TPOALOS/gha-audit) · [all 61 tools](https://tpoalos.github.io)
