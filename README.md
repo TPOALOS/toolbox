@@ -92,3 +92,7 @@ Context (`code`, `string`, `comment`) comes from a rough per-line scan that know
   Files over `--max-bytes` and binary files are skipped for the same reason.
 - It does not understand what an identifier means: it cannot tell that two different ASCII names are confusing (`l` and `1`).
 - Findings are about characters. It does not judge whether the code around them is malicious.
+
+---
+
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [zipcheck](https://github.com/TPOALOS/zipcheck) · [csvguard](https://github.com/TPOALOS/csvguard) · [all 51 tools](https://tpoalos.github.io)
