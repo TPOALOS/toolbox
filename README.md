@@ -106,3 +106,7 @@ failed (for example an unknown revision).
 ```
 python3 -m unittest -v
 ```
+
+---
+
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [repolint](https://github.com/TPOALOS/repolint) · [gha-audit](https://github.com/TPOALOS/gha-audit) · [dockerfile-audit](https://github.com/TPOALOS/dockerfile-audit) · [all 61 tools](https://tpoalos.github.io)
