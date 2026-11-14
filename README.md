@@ -82,3 +82,7 @@ Aliases (`User_Alias`, `Runas_Alias`, `Host_Alias`, `Cmnd_Alias`, also nested) a
 - Missing-`Defaults` findings depend on your sudo version (`use_pty` became the default in 1.9.14; logging goes to syslog by default).
 - File checks look at the file as seen by the user running the tool; they are meaningless for copies, hence `--no-stat`. Include targets with `%h` are skipped.
 - It cannot see rules that come from LDAP or other sudoers sources, or `sudo -l` output.
+
+---
+
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [listenwatch](https://github.com/TPOALOS/listenwatch) · [sshcfg-audit](https://github.com/TPOALOS/sshcfg-audit) · [sshkey-audit](https://github.com/TPOALOS/sshkey-audit) · [all 51 tools](https://tpoalos.github.io)
