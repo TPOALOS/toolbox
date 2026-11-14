@@ -67,3 +67,7 @@ python3 -m unittest -v
 ## License
 
 MIT (c) TPOALOS
+
+---
+
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [cmdguard](https://github.com/TPOALOS/cmdguard) · [mcpaudit](https://github.com/TPOALOS/mcpaudit) · [injectscan](https://github.com/TPOALOS/injectscan) · [all 51 tools](https://tpoalos.github.io)
