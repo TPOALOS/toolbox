@@ -76,3 +76,7 @@ Tests build synthetic JPEG and PNG files at runtime; there are no real photos in
 ## License
 
 MIT (c) TPOALOS
+
+---
+
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [secretscan](https://github.com/TPOALOS/secretscan) · [githook-guard](https://github.com/TPOALOS/githook-guard) · [gitidentity-audit](https://github.com/TPOALOS/gitidentity-audit) · [all 51 tools](https://tpoalos.github.io)
