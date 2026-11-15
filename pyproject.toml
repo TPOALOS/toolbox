@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "costmap"
+version = "1.0.0"
+description = "Map a strategy's net Sharpe across transaction costs and volatility regimes (no look-ahead labels) to see where the edge dies. Pure Python, no dependencies."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "TPOALOS"}]
+keywords = ["trading", "transaction-costs", "market-regimes", "sharpe-ratio", "backtesting", "quant", "heatmap"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Financial and Insurance Industry",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Office/Business :: Financial :: Investment",
+]
+
+[project.urls]
+Homepage = "https://github.com/TPOALOS/costmap"
+Issues = "https://github.com/TPOALOS/costmap/issues"
+
+[project.scripts]
+costmap = "costmap.cli:main"
+
+[tool.setuptools]
+packages = ["costmap"]
