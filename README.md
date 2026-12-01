@@ -35,7 +35,7 @@ The five main tools have their own repositories: [hostguard](https://github.com/
 
 | Tool | What it does |
 |---|---|
-| [**cmdguard**](ai/cmdguard) | Allow, ask or deny shell commands proposed by an AI agent: a safety net and Claude Code PreToolUse hook, never runs the command |
+| [**cmdguard**](ai/cmdguard) | Allow, ask or deny shell commands proposed by an AI agent: a safety net and PreToolUse hook for coding agents, never runs the command |
 | [**ctxpack**](ai/ctxpack) | Pack a project into one prompt-ready file for an AI assistant: respects .gitignore, leaves out secrets, redacts tokens, strips invisible Unicode |
 | [**injectscan**](ai/injectscan) | Find hidden instructions aimed at AI assistants: invisible Unicode (decoded), hidden HTML, comments, padded text, encoded payloads |
 | [**mcpaudit**](ai/mcpaudit) | Audit MCP server configs for risky settings: literal secrets, unpinned npx downloads, shells, plain-http remotes, broad file access |

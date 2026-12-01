@@ -21,9 +21,9 @@ ALLOW
 
 One file, standard library only.
 
-## Use it as a Claude Code hook
+## Use it as an agent hook
 
-Claude Code can run a program before every tool call (a `PreToolUse` hook) and block the call. cmdguard speaks that protocol: it reads the
+Coding agents with a hook system can run a program before every tool call (a `PreToolUse` hook) and block the call. cmdguard speaks that protocol: it reads the
 hook's JSON on stdin, looks at `tool_input.command` for the `Bash` tool, and answers with the documented exit codes. `cmdguard install`
 prints the snippet to add to your `settings.json` (it **never edits your settings itself**):
 
@@ -43,7 +43,7 @@ prints the snippet to add to your `settings.json` (it **never edits your setting
 - **Fails closed**: unreadable input or a crash inside cmdguard blocks the call instead of letting it through (`--fail-open` flips that),
   because only exit code `2` blocks.
 
-The format follows the Claude Code hooks documentation at the time of writing; check it if a future release changes.
+The format follows the agent's hooks documentation at the time of writing; check it if a future release changes.
 
 ## What it catches
 

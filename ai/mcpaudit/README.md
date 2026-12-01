@@ -25,13 +25,13 @@ Offline and read-only: it **never starts a server and never contacts a URL**. St
 
 ```bash
 pip install git+https://github.com/TPOALOS/toolbox#subdirectory=ai/mcpaudit          # or copy mcpaudit.py
-mcpaudit                       # looks in the usual places for Claude Code, Claude Desktop, Cursor, Windsurf, VS Code
-mcpaudit .mcp.json ~/.claude.json
+mcpaudit                       # looks in the usual places for AI coding agents, desktop AI apps, Cursor, Windsurf, VS Code
+mcpaudit .mcp.json ~/.cursor/mcp.json
 mcpaudit .mcp.json --json --min-severity MEDIUM
 ```
 
-It understands the `mcpServers` shape (Claude Code's `.mcp.json` and `~/.claude.json`, including the per-project entries,
-Claude Desktop, Cursor, Windsurf) and the `servers` shape used by VS Code. Stdio servers (`command`, `args`, `env`) and remote servers
+It understands the `mcpServers` shape (project `.mcp.json` files and the user-level config files of AI coding agents,
+including their per-project entries, desktop AI apps, Cursor, Windsurf) and the `servers` shape used by VS Code. Stdio servers (`command`, `args`, `env`) and remote servers
 (`type`, `url`, `headers`) are both covered; `${VAR}` references are recognised as the right way to keep secrets out of the file.
 
 ## What it flags

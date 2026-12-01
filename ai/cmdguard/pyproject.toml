@@ -5,12 +5,12 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "cmdguard"
 version = "1.0.0"
-description = "Allow, ask or deny shell commands proposed by an AI agent: a safety net and Claude Code PreToolUse hook. Never runs the command. No dependencies."
+description = "Allow, ask or deny shell commands proposed by an AI agent: a safety net and PreToolUse hook for coding agents. Never runs the command. No dependencies."
 readme = "README.md"
 requires-python = ">=3.9"
 license = {text = "MIT"}
 authors = [{name = "TPOALOS"}]
-keywords = ["ai-agents", "claude-code", "hooks", "shell", "safety"]
+keywords = ["ai-agents", "coding-agents", "hooks", "shell", "safety"]
 classifiers = [
     "Environment :: Console",
     "Intended Audience :: Developers",

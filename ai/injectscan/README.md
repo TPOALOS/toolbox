@@ -20,7 +20,7 @@ Offline, read-only, standard library only.
 ```bash
 pip install git+https://github.com/TPOALOS/toolbox#subdirectory=ai/injectscan          # or copy injectscan.py
 injectscan page.html notes.md
-injectscan . --project            # only AI instruction files: CLAUDE.md, AGENTS.md, .cursorrules, skills, .claude/ ...
+injectscan . --project            # only AI instruction files: AGENTS.md, .cursorrules, skills, agent config folders ...
 injectscan docs/ -r --min-severity MEDIUM
 curl -s https://example.com/page | injectscan -
 injectscan suspicious.md --sanitize > clean.md        # prints a copy with every invisible character removed
