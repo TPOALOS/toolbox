@@ -13,7 +13,7 @@ import ipaddress
 import re
 import sys
 
-__version__ = "1.1.0"
+__version__ = "1.2.0"
 
 PRIVATE_KEY = re.compile(
     r"-----BEGIN [A-Z ]*PRIVATE KEY-----.*?-----END [A-Z ]*PRIVATE KEY-----", re.S)
@@ -21,7 +21,9 @@ JWT = re.compile(r"\beyJ[A-Za-z0-9_-]{5,}\.eyJ[A-Za-z0-9_-]{5,}\.[A-Za-z0-9_-]{3
 BEARER = re.compile(r"(?i)\b(bearer|basic)\s+[A-Za-z0-9._~+/=-]{8,}")
 KV_SECRET = re.compile(
     r"(?i)\b([A-Za-z0-9_.-]*(?:password|passwd|pwd|secret|token|api[_-]?key|apikey|"
-    r"auth(?!or(?!iz)|enticat)|credential)[A-Za-z0-9_.-]*)(\s*[=:]\s*)(\"[^\"]*\"|'[^']*'|[^\s,;&\"']+)")
+    r"auth(?!or(?!iz)|enticat)|credential)[A-Za-z0-9_.-]*)(['\"]?\s*[=:]\s*)(\"[^\"]*\"|'[^']*'|[^\s,;&\"']+)")
+# Azure storage connection strings: the key name does not say "secret", so it needs its own rule
+AZURE_KEY = re.compile(r"(?i)\b(AccountKey|SharedAccessKey)=([A-Za-z0-9+/]{20,}={0,2})")
 AWS_KEY = re.compile(r"\b(?:AKIA|ASIA)[0-9A-Z]{16}\b")
 GITHUB_TOKEN = re.compile(r"\b(?:gh[pousr]_[A-Za-z0-9]{36,}|github_pat_[A-Za-z0-9_]{50,})\b")
 SLACK_TOKEN = re.compile(r"\bxox[baprs]-[A-Za-z0-9-]{10,}\b")
@@ -105,8 +107,15 @@ def _kv(s, t):
         if value.startswith("[REDACTED") or re.match(r"^\[[A-Z_]+_\d+\]$", value) \
                 or value.lower() in ("bearer", "basic"):
             return m.group(0)
+        if len(value) >= 2 and value[0] == value[-1] and value[0] in "\"'":
+            # keep the quotes so JSON and YAML stay valid: "password": "[REDACTED:SECRET]"
+            return m.group(1) + m.group(2) + value[0] + s.tag("SECRET", value[1:-1]) + value[0]
         return m.group(1) + m.group(2) + s.tag("SECRET", value)
     return KV_SECRET.sub(rep, t)
+
+
+def _azure(s, t):
+    return AZURE_KEY.sub(lambda m: m.group(1) + "=" + s.tag("SECRET", m.group(2)), t)
 
 
 def _url_creds(s, t):
@@ -155,6 +164,7 @@ RULES = [
     ("ai-api-key", _simple("API_KEY", AI_KEY)),
     ("google-api-key", _simple("API_KEY", GOOGLE_KEY)),
     ("stripe-key", _simple("API_KEY", STRIPE_KEY)),
+    ("azure-key", _azure),
     ("key-value-secret", _kv),
     ("email", _simple("EMAIL", EMAIL)),
     ("card", _card),

@@ -152,6 +152,36 @@ class NewRuleTests(unittest.TestCase):
         self.assertEqual(scrub(value, skip=["npm-token"]), value)
 
 
+class StructuredLogTests(unittest.TestCase):
+    SECRET = "Zx81kPq2" + "LmN0aBqT"
+
+    def test_json_keys_are_redacted_and_json_stays_valid(self):
+        import json
+        line = json.dumps({"user": "bob", "password": self.SECRET, "db": {"api_key": self.SECRET}})
+        out = scrub(line)
+        self.assertNotIn(self.SECRET, out)
+        data = json.loads(out)
+        self.assertEqual(data["password"], "[REDACTED:SECRET]")
+        self.assertEqual(data["db"]["api_key"], "[REDACTED:SECRET]")
+        self.assertEqual(data["user"], "bob")
+
+    def test_single_quoted_yaml_style(self):
+        self.assertEqual(scrub("'token': '%s'" % self.SECRET), "'token': '[REDACTED:SECRET]'")
+
+    def test_unquoted_values_unchanged(self):
+        self.assertEqual(scrub("password=%s user=bob" % self.SECRET), "password=[REDACTED:SECRET] user=bob")
+
+    def test_azure_connection_string(self):
+        key = "Qm9vZ3VzS2V5Rm9y" + "VGVzdHNPbmx5Tm90UmVhbA=="
+        out = scrub("DefaultEndpointsProtocol=https;AccountName=acct;AccountKey=%s;EndpointSuffix=core.windows.net" % key)
+        self.assertNotIn(key, out)
+        self.assertIn("AccountKey=[REDACTED:SECRET];EndpointSuffix=core.windows.net", out)
+
+    def test_stable_tags_still_match_across_lines(self):
+        out = scrub('{"password": "%s"}\npassword=%s' % (self.SECRET, self.SECRET), stable=True)
+        self.assertEqual(out, '{"password": "[SECRET_1]"}\npassword=[SECRET_1]')
+
+
 class LiteralTests(unittest.TestCase):
     def test_literal_replaced_case_insensitively(self):
         out = scrub("host Db-Prod-01 and db-prod-01", literals=["db-prod-01"])

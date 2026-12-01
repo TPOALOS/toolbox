@@ -40,7 +40,8 @@ log is still debuggable.
 
 Run `python3 logscrub.py --list-rules` for the names. Private key blocks, JWTs,
 credentials inside URLs, Bearer/Basic tokens, AWS/GitHub/Slack tokens,
-`password/secret/token/api_key = value` pairs, e-mail addresses, credit card numbers
+`password/secret/token/api_key = value` pairs (also JSON/YAML `"password": "..."`, keeping the quotes so the
+file stays valid), Azure storage account keys, e-mail addresses, credit card numbers
 (Luhn-checked), MAC addresses, IPv4/IPv6 addresses, and user names in home paths. Also GitLab, npm,
 PyPI, SendGrid, Google, Stripe and Anthropic/OpenAI-style keys and Slack/Discord webhook URLs.
 

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.0
+
+- Fix: secrets in JSON and YAML logs (`"password": "..."`) were left in place, because the key was followed by a quote. They are now redacted and the quotes are kept, so the output is still valid JSON.
+- New rule `azure-key`: storage account keys in connection strings (`AccountKey=`, `SharedAccessKey=`).
+
 ## 1.1.0
 
 - New rules: GitLab, npm, PyPI, SendGrid, Google, Stripe and Anthropic/OpenAI-style keys, Slack/Discord webhook URLs
