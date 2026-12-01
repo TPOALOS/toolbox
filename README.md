@@ -3,7 +3,7 @@
 [![tests](https://github.com/TPOALOS/toolbox/actions/workflows/tests.yml/badge.svg)](https://github.com/TPOALOS/toolbox/actions/workflows/tests.yml)
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-**65 small command-line tools in one place.** Pure Python, no dependencies, defensive and read-only by default.
+**66 small command-line tools in one place.** Pure Python, no dependencies, defensive and read-only by default.
 Each tool lives in its own folder with its own README, tests and licence.
 
 ## Use a tool
@@ -134,6 +134,7 @@ The five main tools have their own repositories: [hostguard](https://github.com/
 | [**ruinsim**](finance/ruinsim) | Bootstrap your trade list: drawdown and risk of ruin by position size, with Kelly and block resampling |
 | [**slipcheck**](finance/slipcheck) | Measure real slippage and fee cost of your fills with a bootstrap interval and check your backtest cost assumption |
 | [**strategy-graveyard**](finance/strategy-graveyard) | Classic trading rules on null random-walk markets: what does luck look like, and does your history beat it? |
+| [**walkforward**](finance/walkforward) | Walk-forward selection test: does picking the best strategy variant on past data beat random picks out of sample? |
 
 ## Early experiments
 
