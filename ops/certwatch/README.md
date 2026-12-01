@@ -40,4 +40,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [cronnext](https://github.com/TPOALOS/toolbox/tree/main/ops/cronnext) · [dupefind](https://github.com/TPOALOS/toolbox/tree/main/ops/dupefind) · [backupcheck](https://github.com/TPOALOS/toolbox/tree/main/ops/backupcheck) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [cronnext](https://github.com/TPOALOS/toolbox/tree/main/ops/cronnext) · [dupefind](https://github.com/TPOALOS/toolbox/tree/main/ops/dupefind) · [backupcheck](https://github.com/TPOALOS/toolbox/tree/main/ops/backupcheck) · [all tools](https://github.com/TPOALOS/toolbox)

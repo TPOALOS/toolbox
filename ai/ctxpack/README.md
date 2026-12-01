@@ -58,4 +58,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [tokcount](https://github.com/TPOALOS/toolbox/tree/main/ai/tokcount) · [cmdguard](https://github.com/TPOALOS/toolbox/tree/main/ai/cmdguard) · [mcpaudit](https://github.com/TPOALOS/toolbox/tree/main/ai/mcpaudit) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [tokcount](https://github.com/TPOALOS/toolbox/tree/main/ai/tokcount) · [cmdguard](https://github.com/TPOALOS/toolbox/tree/main/ai/cmdguard) · [mcpaudit](https://github.com/TPOALOS/toolbox/tree/main/ai/mcpaudit) · [all tools](https://github.com/TPOALOS/toolbox)

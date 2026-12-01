@@ -95,4 +95,4 @@ Context (`code`, `string`, `comment`) comes from a rough per-line scan that know
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [zipcheck](https://github.com/TPOALOS/toolbox/tree/main/files/zipcheck) · [csvguard](https://github.com/TPOALOS/toolbox/tree/main/files/csvguard) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [zipcheck](https://github.com/TPOALOS/toolbox/tree/main/files/zipcheck) · [csvguard](https://github.com/TPOALOS/toolbox/tree/main/files/csvguard) · [all tools](https://github.com/TPOALOS/toolbox)

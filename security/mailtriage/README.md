@@ -66,4 +66,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [urlcheck](https://github.com/TPOALOS/toolbox/tree/main/security/urlcheck) · [pathaudit](https://github.com/TPOALOS/toolbox/tree/main/security/pathaudit) · [symlinkcheck](https://github.com/TPOALOS/toolbox/tree/main/security/symlinkcheck) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [urlcheck](https://github.com/TPOALOS/toolbox/tree/main/security/urlcheck) · [pathaudit](https://github.com/TPOALOS/toolbox/tree/main/security/pathaudit) · [symlinkcheck](https://github.com/TPOALOS/toolbox/tree/main/security/symlinkcheck) · [all tools](https://github.com/TPOALOS/toolbox)

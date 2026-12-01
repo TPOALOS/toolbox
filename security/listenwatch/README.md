@@ -70,4 +70,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [sshcfg-audit](https://github.com/TPOALOS/toolbox/tree/main/security/sshcfg-audit) · [sshkey-audit](https://github.com/TPOALOS/toolbox/tree/main/security/sshkey-audit) · [authlog-summary](https://github.com/TPOALOS/toolbox/tree/main/security/authlog-summary) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [sshcfg-audit](https://github.com/TPOALOS/toolbox/tree/main/security/sshcfg-audit) · [sshkey-audit](https://github.com/TPOALOS/toolbox/tree/main/security/sshkey-audit) · [authlog-summary](https://github.com/TPOALOS/toolbox/tree/main/security/authlog-summary) · [all tools](https://github.com/TPOALOS/toolbox)

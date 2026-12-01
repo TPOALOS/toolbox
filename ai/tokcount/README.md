@@ -70,4 +70,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [cmdguard](https://github.com/TPOALOS/toolbox/tree/main/ai/cmdguard) · [mcpaudit](https://github.com/TPOALOS/toolbox/tree/main/ai/mcpaudit) · [injectscan](https://github.com/TPOALOS/toolbox/tree/main/ai/injectscan) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [cmdguard](https://github.com/TPOALOS/toolbox/tree/main/ai/cmdguard) · [mcpaudit](https://github.com/TPOALOS/toolbox/tree/main/ai/mcpaudit) · [injectscan](https://github.com/TPOALOS/toolbox/tree/main/ai/injectscan) · [all tools](https://github.com/TPOALOS/toolbox)

@@ -65,4 +65,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [certwatch](https://github.com/TPOALOS/toolbox/tree/main/ops/certwatch) · [cronnext](https://github.com/TPOALOS/toolbox/tree/main/ops/cronnext) · [dupefind](https://github.com/TPOALOS/toolbox/tree/main/ops/dupefind) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [certwatch](https://github.com/TPOALOS/toolbox/tree/main/ops/certwatch) · [cronnext](https://github.com/TPOALOS/toolbox/tree/main/ops/cronnext) · [dupefind](https://github.com/TPOALOS/toolbox/tree/main/ops/dupefind) · [all tools](https://github.com/TPOALOS/toolbox)

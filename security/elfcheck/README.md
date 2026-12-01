@@ -54,4 +54,4 @@ MIT licensed.
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [iocgrep](https://github.com/TPOALOS/toolbox/tree/main/security/iocgrep) · [listenwatch](https://github.com/TPOALOS/toolbox/tree/main/security/listenwatch) · [sshcfg-audit](https://github.com/TPOALOS/toolbox/tree/main/security/sshcfg-audit) · [all 61 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [iocgrep](https://github.com/TPOALOS/toolbox/tree/main/security/iocgrep) · [listenwatch](https://github.com/TPOALOS/toolbox/tree/main/security/listenwatch) · [sshcfg-audit](https://github.com/TPOALOS/toolbox/tree/main/security/sshcfg-audit) · [all tools](https://github.com/TPOALOS/toolbox)

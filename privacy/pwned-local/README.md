@@ -70,4 +70,4 @@ MIT licensed.
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [pwhash-audit](https://github.com/TPOALOS/toolbox/tree/main/privacy/pwhash-audit) · [exifstrip](https://github.com/TPOALOS/toolbox/tree/main/privacy/exifstrip) · [secretscan](https://github.com/TPOALOS/toolbox/tree/main/privacy/secretscan) · [all 61 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [pwhash-audit](https://github.com/TPOALOS/toolbox/tree/main/privacy/pwhash-audit) · [exifstrip](https://github.com/TPOALOS/toolbox/tree/main/privacy/exifstrip) · [secretscan](https://github.com/TPOALOS/toolbox/tree/main/privacy/secretscan) · [all tools](https://github.com/TPOALOS/toolbox)

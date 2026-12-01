@@ -173,4 +173,4 @@ MIT. pocketledger is a bookkeeping and planning aid, not tax, legal or investmen
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [hostguard](https://github.com/TPOALOS/hostguard) · [portlens](https://github.com/TPOALOS/toolbox/tree/main/apps/portlens) · [pcaplens](https://github.com/TPOALOS/toolbox/tree/main/apps/pcaplens) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [hostguard](https://github.com/TPOALOS/hostguard) · [portlens](https://github.com/TPOALOS/toolbox/tree/main/apps/portlens) · [pcaplens](https://github.com/TPOALOS/toolbox/tree/main/apps/pcaplens) · [all tools](https://github.com/TPOALOS/toolbox)

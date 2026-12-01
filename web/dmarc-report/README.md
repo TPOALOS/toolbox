@@ -84,4 +84,4 @@ Synthetic data only. MIT licence.
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [nginxcheck](https://github.com/TPOALOS/toolbox/tree/main/web/nginxcheck) · [cookiecheck](https://github.com/TPOALOS/toolbox/tree/main/web/cookiecheck) · [mailauth-lint](https://github.com/TPOALOS/toolbox/tree/main/web/mailauth-lint) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [nginxcheck](https://github.com/TPOALOS/toolbox/tree/main/web/nginxcheck) · [cookiecheck](https://github.com/TPOALOS/toolbox/tree/main/web/cookiecheck) · [mailauth-lint](https://github.com/TPOALOS/toolbox/tree/main/web/mailauth-lint) · [all tools](https://github.com/TPOALOS/toolbox)

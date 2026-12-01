@@ -61,4 +61,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [dupefind](https://github.com/TPOALOS/toolbox/tree/main/ops/dupefind) · [backupcheck](https://github.com/TPOALOS/toolbox/tree/main/ops/backupcheck) · [jobwatch](https://github.com/TPOALOS/toolbox/tree/main/ops/jobwatch) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [dupefind](https://github.com/TPOALOS/toolbox/tree/main/ops/dupefind) · [backupcheck](https://github.com/TPOALOS/toolbox/tree/main/ops/backupcheck) · [jobwatch](https://github.com/TPOALOS/toolbox/tree/main/ops/jobwatch) · [all tools](https://github.com/TPOALOS/toolbox)

@@ -63,4 +63,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [pwlint](https://github.com/TPOALOS/toolbox/tree/main/privacy/pwlint) · [exifstrip](https://github.com/TPOALOS/toolbox/tree/main/privacy/exifstrip) · [secretscan](https://github.com/TPOALOS/toolbox/tree/main/privacy/secretscan) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [pwlint](https://github.com/TPOALOS/toolbox/tree/main/privacy/pwlint) · [exifstrip](https://github.com/TPOALOS/toolbox/tree/main/privacy/exifstrip) · [secretscan](https://github.com/TPOALOS/toolbox/tree/main/privacy/secretscan) · [all tools](https://github.com/TPOALOS/toolbox)

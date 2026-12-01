@@ -79,4 +79,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [secretscan](https://github.com/TPOALOS/toolbox/tree/main/privacy/secretscan) · [githook-guard](https://github.com/TPOALOS/toolbox/tree/main/privacy/githook-guard) · [gitidentity-audit](https://github.com/TPOALOS/toolbox/tree/main/privacy/gitidentity-audit) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [secretscan](https://github.com/TPOALOS/toolbox/tree/main/privacy/secretscan) · [githook-guard](https://github.com/TPOALOS/toolbox/tree/main/privacy/githook-guard) · [gitidentity-audit](https://github.com/TPOALOS/toolbox/tree/main/privacy/gitidentity-audit) · [all tools](https://github.com/TPOALOS/toolbox)

@@ -81,4 +81,4 @@ Exit codes: `0` clean, `1` findings at or above `--fail-on`, `2` usage or input 
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [zonelint](https://github.com/TPOALOS/toolbox/tree/main/cloud/zonelint) · [planguard](https://github.com/TPOALOS/toolbox/tree/main/cloud/planguard) · [iamlint](https://github.com/TPOALOS/toolbox/tree/main/cloud/iamlint) · [all 61 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [zonelint](https://github.com/TPOALOS/toolbox/tree/main/cloud/zonelint) · [planguard](https://github.com/TPOALOS/toolbox/tree/main/cloud/planguard) · [iamlint](https://github.com/TPOALOS/toolbox/tree/main/cloud/iamlint) · [all tools](https://github.com/TPOALOS/toolbox)

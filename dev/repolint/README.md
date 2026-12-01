@@ -62,4 +62,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [gha-audit](https://github.com/TPOALOS/toolbox/tree/main/dev/gha-audit) · [dockerfile-audit](https://github.com/TPOALOS/toolbox/tree/main/dev/dockerfile-audit) · [reqpin](https://github.com/TPOALOS/toolbox/tree/main/dev/reqpin) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [gha-audit](https://github.com/TPOALOS/toolbox/tree/main/dev/gha-audit) · [dockerfile-audit](https://github.com/TPOALOS/toolbox/tree/main/dev/dockerfile-audit) · [reqpin](https://github.com/TPOALOS/toolbox/tree/main/dev/reqpin) · [all tools](https://github.com/TPOALOS/toolbox)

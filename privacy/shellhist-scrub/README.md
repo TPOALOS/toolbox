@@ -65,4 +65,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [envdrift](https://github.com/TPOALOS/toolbox/tree/main/privacy/envdrift) · [pwlint](https://github.com/TPOALOS/toolbox/tree/main/privacy/pwlint) · [exifstrip](https://github.com/TPOALOS/toolbox/tree/main/privacy/exifstrip) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [envdrift](https://github.com/TPOALOS/toolbox/tree/main/privacy/envdrift) · [pwlint](https://github.com/TPOALOS/toolbox/tree/main/privacy/pwlint) · [exifstrip](https://github.com/TPOALOS/toolbox/tree/main/privacy/exifstrip) · [all tools](https://github.com/TPOALOS/toolbox)

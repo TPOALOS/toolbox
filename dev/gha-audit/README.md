@@ -82,4 +82,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [dockerfile-audit](https://github.com/TPOALOS/toolbox/tree/main/dev/dockerfile-audit) · [reqpin](https://github.com/TPOALOS/toolbox/tree/main/dev/reqpin) · [repolint](https://github.com/TPOALOS/toolbox/tree/main/dev/repolint) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [dockerfile-audit](https://github.com/TPOALOS/toolbox/tree/main/dev/dockerfile-audit) · [reqpin](https://github.com/TPOALOS/toolbox/tree/main/dev/reqpin) · [repolint](https://github.com/TPOALOS/toolbox/tree/main/dev/repolint) · [all tools](https://github.com/TPOALOS/toolbox)

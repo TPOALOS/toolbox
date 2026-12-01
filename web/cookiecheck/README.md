@@ -86,4 +86,4 @@ Synthetic data only. MIT licence.
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [mailauth-lint](https://github.com/TPOALOS/toolbox/tree/main/web/mailauth-lint) · [dmarc-report](https://github.com/TPOALOS/toolbox/tree/main/web/dmarc-report) · [nginxcheck](https://github.com/TPOALOS/toolbox/tree/main/web/nginxcheck) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [mailauth-lint](https://github.com/TPOALOS/toolbox/tree/main/web/mailauth-lint) · [dmarc-report](https://github.com/TPOALOS/toolbox/tree/main/web/dmarc-report) · [nginxcheck](https://github.com/TPOALOS/toolbox/tree/main/web/nginxcheck) · [all tools](https://github.com/TPOALOS/toolbox)

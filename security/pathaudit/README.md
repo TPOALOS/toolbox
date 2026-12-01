@@ -100,4 +100,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [symlinkcheck](https://github.com/TPOALOS/toolbox/tree/main/security/symlinkcheck) · [sudoers-audit](https://github.com/TPOALOS/toolbox/tree/main/security/sudoers-audit) · [listenwatch](https://github.com/TPOALOS/toolbox/tree/main/security/listenwatch) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [symlinkcheck](https://github.com/TPOALOS/toolbox/tree/main/security/symlinkcheck) · [sudoers-audit](https://github.com/TPOALOS/toolbox/tree/main/security/sudoers-audit) · [listenwatch](https://github.com/TPOALOS/toolbox/tree/main/security/listenwatch) · [all tools](https://github.com/TPOALOS/toolbox)

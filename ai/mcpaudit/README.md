@@ -61,4 +61,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [injectscan](https://github.com/TPOALOS/toolbox/tree/main/ai/injectscan) · [ctxpack](https://github.com/TPOALOS/toolbox/tree/main/ai/ctxpack) · [tokcount](https://github.com/TPOALOS/toolbox/tree/main/ai/tokcount) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [injectscan](https://github.com/TPOALOS/toolbox/tree/main/ai/injectscan) · [ctxpack](https://github.com/TPOALOS/toolbox/tree/main/ai/ctxpack) · [tokcount](https://github.com/TPOALOS/toolbox/tree/main/ai/tokcount) · [all tools](https://github.com/TPOALOS/toolbox)

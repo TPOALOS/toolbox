@@ -69,4 +69,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [sshkey-audit](https://github.com/TPOALOS/toolbox/tree/main/security/sshkey-audit) · [authlog-summary](https://github.com/TPOALOS/toolbox/tree/main/security/authlog-summary) · [fimcheck](https://github.com/TPOALOS/toolbox/tree/main/security/fimcheck) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [sshkey-audit](https://github.com/TPOALOS/toolbox/tree/main/security/sshkey-audit) · [authlog-summary](https://github.com/TPOALOS/toolbox/tree/main/security/authlog-summary) · [fimcheck](https://github.com/TPOALOS/toolbox/tree/main/security/fimcheck) · [all tools](https://github.com/TPOALOS/toolbox)

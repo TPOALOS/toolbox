@@ -71,4 +71,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [jwtlint](https://github.com/TPOALOS/toolbox/tree/main/security/jwtlint) · [mailtriage](https://github.com/TPOALOS/toolbox/tree/main/security/mailtriage) · [urlcheck](https://github.com/TPOALOS/toolbox/tree/main/security/urlcheck) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [jwtlint](https://github.com/TPOALOS/toolbox/tree/main/security/jwtlint) · [mailtriage](https://github.com/TPOALOS/toolbox/tree/main/security/mailtriage) · [urlcheck](https://github.com/TPOALOS/toolbox/tree/main/security/urlcheck) · [all tools](https://github.com/TPOALOS/toolbox)

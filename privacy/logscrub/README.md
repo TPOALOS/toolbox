@@ -76,4 +76,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [shellhist-scrub](https://github.com/TPOALOS/toolbox/tree/main/privacy/shellhist-scrub) · [envdrift](https://github.com/TPOALOS/toolbox/tree/main/privacy/envdrift) · [pwlint](https://github.com/TPOALOS/toolbox/tree/main/privacy/pwlint) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [shellhist-scrub](https://github.com/TPOALOS/toolbox/tree/main/privacy/shellhist-scrub) · [envdrift](https://github.com/TPOALOS/toolbox/tree/main/privacy/envdrift) · [pwlint](https://github.com/TPOALOS/toolbox/tree/main/privacy/pwlint) · [all tools](https://github.com/TPOALOS/toolbox)

@@ -71,4 +71,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [mailtriage](https://github.com/TPOALOS/toolbox/tree/main/security/mailtriage) · [urlcheck](https://github.com/TPOALOS/toolbox/tree/main/security/urlcheck) · [pathaudit](https://github.com/TPOALOS/toolbox/tree/main/security/pathaudit) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [mailtriage](https://github.com/TPOALOS/toolbox/tree/main/security/mailtriage) · [urlcheck](https://github.com/TPOALOS/toolbox/tree/main/security/urlcheck) · [pathaudit](https://github.com/TPOALOS/toolbox/tree/main/security/pathaudit) · [all tools](https://github.com/TPOALOS/toolbox)

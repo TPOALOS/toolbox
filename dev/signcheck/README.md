@@ -109,4 +109,4 @@ python3 -m unittest -v
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [repolint](https://github.com/TPOALOS/toolbox/tree/main/dev/repolint) · [gha-audit](https://github.com/TPOALOS/toolbox/tree/main/dev/gha-audit) · [dockerfile-audit](https://github.com/TPOALOS/toolbox/tree/main/dev/dockerfile-audit) · [all 61 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [repolint](https://github.com/TPOALOS/toolbox/tree/main/dev/repolint) · [gha-audit](https://github.com/TPOALOS/toolbox/tree/main/dev/gha-audit) · [dockerfile-audit](https://github.com/TPOALOS/toolbox/tree/main/dev/dockerfile-audit) · [all tools](https://github.com/TPOALOS/toolbox)

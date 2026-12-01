@@ -67,4 +67,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [jobwatch](https://github.com/TPOALOS/toolbox/tree/main/ops/jobwatch) · [diskwatch](https://github.com/TPOALOS/toolbox/tree/main/ops/diskwatch) · [expirywatch](https://github.com/TPOALOS/toolbox/tree/main/ops/expirywatch) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [jobwatch](https://github.com/TPOALOS/toolbox/tree/main/ops/jobwatch) · [diskwatch](https://github.com/TPOALOS/toolbox/tree/main/ops/diskwatch) · [expirywatch](https://github.com/TPOALOS/toolbox/tree/main/ops/expirywatch) · [all tools](https://github.com/TPOALOS/toolbox)

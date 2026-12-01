@@ -40,4 +40,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [permaudit](https://github.com/TPOALOS/toolbox/tree/main/security/permaudit) · [headercheck](https://github.com/TPOALOS/toolbox/tree/main/security/headercheck) · [jwtlint](https://github.com/TPOALOS/toolbox/tree/main/security/jwtlint) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [permaudit](https://github.com/TPOALOS/toolbox/tree/main/security/permaudit) · [headercheck](https://github.com/TPOALOS/toolbox/tree/main/security/headercheck) · [jwtlint](https://github.com/TPOALOS/toolbox/tree/main/security/jwtlint) · [all tools](https://github.com/TPOALOS/toolbox)

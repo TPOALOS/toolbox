@@ -49,4 +49,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [fimcheck](https://github.com/TPOALOS/toolbox/tree/main/security/fimcheck) · [permaudit](https://github.com/TPOALOS/toolbox/tree/main/security/permaudit) · [headercheck](https://github.com/TPOALOS/toolbox/tree/main/security/headercheck) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [fimcheck](https://github.com/TPOALOS/toolbox/tree/main/security/fimcheck) · [permaudit](https://github.com/TPOALOS/toolbox/tree/main/security/permaudit) · [headercheck](https://github.com/TPOALOS/toolbox/tree/main/security/headercheck) · [all tools](https://github.com/TPOALOS/toolbox)

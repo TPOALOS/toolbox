@@ -58,4 +58,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [backupcheck](https://github.com/TPOALOS/toolbox/tree/main/ops/backupcheck) · [jobwatch](https://github.com/TPOALOS/toolbox/tree/main/ops/jobwatch) · [diskwatch](https://github.com/TPOALOS/toolbox/tree/main/ops/diskwatch) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [backupcheck](https://github.com/TPOALOS/toolbox/tree/main/ops/backupcheck) · [jobwatch](https://github.com/TPOALOS/toolbox/tree/main/ops/jobwatch) · [diskwatch](https://github.com/TPOALOS/toolbox/tree/main/ops/diskwatch) · [all tools](https://github.com/TPOALOS/toolbox)
