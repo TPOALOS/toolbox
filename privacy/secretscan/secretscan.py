@@ -40,13 +40,16 @@ PATTERNS = [
         r"https://(?:ptb\.|canary\.)?discord(?:app)?\.com/api/webhooks/\d{17,20}/[A-Za-z0-9_-]{50,}")),
     ("jwt", re.compile(r"\beyJ[A-Za-z0-9_-]{10,}\.eyJ[A-Za-z0-9_-]{10,}\.[A-Za-z0-9_-]{10,}\b")),
     ("url-credentials", re.compile(r"\b[a-z][a-z0-9+.-]*://[^\s:/@'\"]+:([^\s@'\"/]{6,})@[^\s'\"]+")),
+    ("azure-storage-key", re.compile(r"(?i)\b(?:AccountKey|SharedAccessKey)=([A-Za-z0-9+/]{40,}={0,2})")),
+    ("bearer-token", re.compile(r"(?i)\bAuthorization['\"]?\s*[:=]\s*['\"]?Bearer\s+([A-Za-z0-9._~+/=-]{20,})")),
+    # the key may be quoted, as in JSON and YAML: "password": "..."
     ("generic-assignment", re.compile(
-        r"(?i)\b(?:password|passwd|secret|api[_-]?key|token)\b\s*[:=]\s*['\"]([^'\"\s]{8,})['\"]")),
+        r"(?i)\b(?:password|passwd|secret|api[_-]?key|token)\b['\"]?\s*[:=]\s*['\"]([^'\"\s]{8,})['\"]")),
 ]
 QUOTED = re.compile(r"['\"]([A-Za-z0-9+/=_-]{24,})['\"]")
 ENTROPY_THRESHOLD = 4.5
 PLACEHOLDER = re.compile(r"(?i)example|placeholder|changeme|your[_-]|xxxx|<.*>|\$\{|dummy|^(?:pass(?:word)?|secret|\*+)$|^\[[A-Z]+(?:[_:][A-Z0-9]+)*\]$")
-WEAK_CHECKED = ("generic-assignment", "url-credentials")
+WEAK_CHECKED = ("generic-assignment", "url-credentials", "bearer-token")
 
 
 def entropy(s):

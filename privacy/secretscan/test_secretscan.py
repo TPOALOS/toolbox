@@ -158,6 +158,33 @@ def run_main(*argv):
     return code, out.getvalue(), err.getvalue()
 
 
+class StructuredSecretTests(unittest.TestCase):
+    VALUE = tok("Zx81kPq2", "LmN0aBqT")
+
+    def rules(self, text):
+        return [f["rule"] for f in secretscan.scan_text(text)]
+
+    def test_quoted_keys_as_in_json_and_yaml(self):
+        self.assertEqual(self.rules('{"password": "%s"}' % self.VALUE), ["generic-assignment"])
+        self.assertEqual(self.rules('{"db": {"secret":"%s"}}' % self.VALUE), ["generic-assignment"])
+        self.assertEqual(self.rules("'api_key': '%s'" % self.VALUE), ["generic-assignment"])
+
+    def test_azure_storage_key(self):
+        key = tok("Qm9vZ3VzS2V5Rm9yVGVzdHNPbmx5", "Tm90UmVhbEJvb2d1c0tleUZvclRlc3RzT25seU5vdFJlYWw=")
+        self.assertEqual(self.rules("DefaultEndpointsProtocol=https;AccountName=a;AccountKey=%s;EndpointSuffix=x" % key),
+                         ["azure-storage-key"])
+
+    def test_bearer_header(self):
+        t = tok("Zx81kPq2LmN0aBqT", "yU7wE3rT")
+        self.assertEqual(self.rules("Authorization: Bearer %s" % t), ["bearer-token"])
+        self.assertEqual(self.rules('headers = {"Authorization": "Bearer %s"}' % t), ["bearer-token"])
+
+    def test_placeholders_and_lookalike_words_stay_quiet(self):
+        for line in ('{"password": "changeme123"}', "Authorization: Bearer YOUR_TOKEN_HERE_123456",
+                     '"token": "${TOKEN_FROM_ENV}"', 'author: "Jane Doe Jr."', 'secretary = "Mrs. Smith-Jones"'):
+            self.assertEqual(self.rules(line), [], line)
+
+
 class MissingPathTests(unittest.TestCase):
     def test_missing_path_is_an_error_not_zero_findings(self):
         with tempfile.TemporaryDirectory() as d:

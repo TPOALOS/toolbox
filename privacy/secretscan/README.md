@@ -48,8 +48,9 @@ bring old findings back. Rotate the credentials you baselined anyway.
 AWS access key IDs, GitHub tokens (classic and fine-grained), GitLab tokens, Slack tokens and webhooks,
 Discord webhooks, Google API keys, Stripe live keys, npm and PyPI tokens, SendGrid keys, Anthropic and
 OpenAI-style API keys, JWTs, PEM private key headers, credentials inside URLs
-(`postgres://user:pass@host`), `password/secret/token/api_key = "..."` assignments, and high-entropy quoted
-strings. Matches are redacted (`AKIA******OP`). Obvious placeholders (`changeme`, `${VAR}`, `<your-key>`) are ignored.
+(`postgres://user:pass@host`), Azure storage account keys, `Authorization: Bearer` tokens,
+`password/secret/token/api_key = "..."` assignments (also with quoted keys, as in JSON and YAML:
+`"password": "..."`), and high-entropy quoted strings. Matches are redacted (`AKIA******OP`). Obvious placeholders (`changeme`, `${VAR}`, `<your-key>`) are ignored.
 
 Add `secretscan:ignore` in a comment on a line to suppress a known false positive.
 Binary files, files over 1 MB, and `.git`, `node_modules`, virtualenv and build directories are skipped.
