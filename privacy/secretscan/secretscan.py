@@ -14,7 +14,7 @@ import re
 import subprocess
 import sys
 
-__version__ = "1.1.1"
+__version__ = "1.1.2"
 
 SKIP_DIRS = {".git", "node_modules", "__pycache__", ".venv", "venv", ".tox", ".mypy_cache", ".pytest_cache",
              ".ruff_cache", "dist", "build", ".eggs"}
@@ -143,6 +143,9 @@ def scan_file(path):
 
 def walk(paths):
     for p in paths:
+        if not os.path.exists(p):
+            # os.walk() yields nothing for a missing path, which would report a typo as "0 findings"
+            raise FileNotFoundError("no such file or directory: %s" % p)
         if os.path.isfile(p):
             yield p
             continue

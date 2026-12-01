@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.2
+
+- Fix: a path that does not exist (a typo, or a folder that was moved) was reported as "0 finding(s)" with exit code 0, so a CI job could pass without scanning anything. It is now an error (exit code 2).
+
 ## 1.1.1
 
 - Redaction placeholders such as `[SECRET_1]` or `[REDACTED:SECRET]` (as produced by logscrub) are no longer reported

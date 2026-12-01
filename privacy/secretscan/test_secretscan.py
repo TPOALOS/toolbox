@@ -158,6 +158,22 @@ def run_main(*argv):
     return code, out.getvalue(), err.getvalue()
 
 
+class MissingPathTests(unittest.TestCase):
+    def test_missing_path_is_an_error_not_zero_findings(self):
+        with tempfile.TemporaryDirectory() as d:
+            code, out, err = run_main(os.path.join(d, "srcc"))
+        self.assertEqual(code, 2)
+        self.assertIn("no such file or directory", err)
+        self.assertNotIn("0 finding", err)
+
+    def test_one_missing_path_among_good_ones_still_fails(self):
+        with tempfile.TemporaryDirectory() as d:
+            good = os.path.join(d, "a.txt")
+            with open(good, "w") as fh:
+                fh.write("hello")
+            self.assertEqual(run_main(good, os.path.join(d, "typo"))[0], 2)
+
+
 class BaselineAndExcludeTests(unittest.TestCase):
     def setUp(self):
         self._t = tempfile.TemporaryDirectory()
