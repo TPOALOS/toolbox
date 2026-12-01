@@ -241,11 +241,12 @@ class ScanTests(TmpCase):
 
     def test_basic_hit_and_exit(self):
         ioc = self.ioc()
-        self.write("logs/a.log", "ok\nconn 192.0.2.1 token=abc\nfoo\n")
+        # upper case: tempfile names are lower case, so the secret cannot appear in the path by chance
+        self.write("logs/a.log", "ok\nconn 192.0.2.1 token=SECRETVALUE\nfoo\n")
         code, out, err = self.cli(ioc, os.path.join(self.tmp, "logs"))
         self.assertEqual(code, 1)
         self.assertIn("a.log:2: ip 192.0.2.1", out)
-        self.assertNotIn("abc", out.split("Summary")[0])
+        self.assertNotIn("SECRETVALUE", out.split("Summary")[0])
 
     def test_no_hit_exit0(self):
         ioc = self.ioc()
