@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcpaudit"
+version = "1.0.0"
+description = "Audit MCP server configs for risky settings: literal secrets, unpinned npx downloads, shells, plain-http remotes, over-broad file access. Offline, never starts a server. No dependencies."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "TPOALOS"}]
+keywords = ["mcp", "model-context-protocol", "ai-security", "audit", "agents"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+
+[project.urls]
+Homepage = "https://github.com/TPOALOS/mcpaudit"
+
+[project.scripts]
+mcpaudit = "mcpaudit:main"
+
+[tool.setuptools]
+py-modules = ["mcpaudit"]
