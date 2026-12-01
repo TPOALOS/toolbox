@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ohlcvlint"
+version = "1.0.0"
+description = "Lint OHLCV price data for bad bars, duplicates, gaps, unadjusted splits, spikes and stale prices before you backtest on it. Pure Python, no dependencies."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "TPOALOS"}]
+keywords = ["ohlcv", "data-quality", "linter", "backtesting", "market-data", "trading", "quant"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Financial and Insurance Industry",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Office/Business :: Financial :: Investment",
+]
+
+[project.urls]
+Homepage = "https://github.com/TPOALOS/ohlcvlint"
+Issues = "https://github.com/TPOALOS/ohlcvlint/issues"
+
+[project.scripts]
+ohlcvlint = "ohlcvlint.cli:main"
+
+[tool.setuptools]
+packages = ["ohlcvlint"]
