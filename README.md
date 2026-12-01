@@ -12,7 +12,9 @@ Each tool lives in its own folder with its own README, tests and licence.
 pip install "git+https://github.com/TPOALOS/toolbox#subdirectory=<folder>/<tool>"
 ```
 
-or clone the repository and run it from its folder:
+`ctfhost`, `pcaplens`, `portlens` and the tools under `archive/` have no installer: run those from a clone.
+
+For any tool you can also clone the repository and run it from its folder:
 
 ```bash
 git clone https://github.com/TPOALOS/toolbox
