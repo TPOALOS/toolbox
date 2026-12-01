@@ -1,0 +1,9 @@
+# pocketledger categorisation rules: first match wins
+/migros|bim|a101|carrefour/            => Expenses:Groceries
+/netflix|spotify|youtube premium/      => Expenses:Subscriptions
+/gym|fitness/                          => Expenses:Health
+/maas|salary/ amount>0                 => Income:Salary
+/shell|opet|petrol/                    => Expenses:Transport
+/restaurant|cafe|kebap|pizza/          => Expenses:Dining
+/electric|elektrik|su fatura|dogalgaz/ => Expenses:Utilities
+/rent|kira/                            => Expenses:Rent
