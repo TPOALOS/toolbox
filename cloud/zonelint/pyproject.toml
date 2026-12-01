@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zonelint"
+version = "1.0.0"
+description = "Offline lint of DNS zone files (BIND master format): SOA/NS sanity, CNAME conflicts, SPF/DMARC, takeover-prone targets. Never does DNS lookups. No dependencies."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "TPOALOS"}]
+keywords = ["dns", "bind", "zone-file", "lint", "security"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+
+[project.urls]
+Homepage = "https://github.com/TPOALOS/zonelint"
+
+[project.scripts]
+zonelint = "zonelint:main"
+
+[tool.setuptools]
+py-modules = ["zonelint"]
