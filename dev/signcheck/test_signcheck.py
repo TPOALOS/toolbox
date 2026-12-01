@@ -521,6 +521,9 @@ class RealGitTests(unittest.TestCase):
             "GIT_TERMINAL_PROMPT": "0",
         }
         self.git("init", "-q", "-b", "main", ".")
+        # A commit may start background maintenance, which writes to .git while a test is comparing snapshots.
+        self.git("config", "maintenance.auto", "false")
+        self.git("config", "gc.auto", "0")
 
     def git(self, *args, **kw):
         env = dict(self.env)
