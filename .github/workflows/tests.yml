@@ -14,7 +14,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, macos-latest]
+        # Linux covers the supported Python versions; one macOS job (oldest supported Python) covers the platform.
+        os: [ubuntu-latest]
         python-version: ["3.10", "3.12", "3.13"]
         include:
           - os: macos-latest
