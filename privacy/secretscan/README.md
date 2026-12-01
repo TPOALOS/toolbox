@@ -14,7 +14,7 @@ secretscan: 3 finding(s)
 ## Install and usage
 
 ```bash
-pip install git+https://github.com/TPOALOS/secretscan     # or just copy secretscan.py
+pip install git+https://github.com/TPOALOS/toolbox#subdirectory=privacy/secretscan     # or just copy secretscan.py
 secretscan [paths ...]            # default: current directory
 secretscan --staged               # scan what is staged for commit
 secretscan --json src/            # machine-readable output
@@ -71,4 +71,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [githook-guard](https://github.com/TPOALOS/githook-guard) · [gitidentity-audit](https://github.com/TPOALOS/gitidentity-audit) · [logscrub](https://github.com/TPOALOS/logscrub) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [githook-guard](https://github.com/TPOALOS/toolbox/tree/main/privacy/githook-guard) · [gitidentity-audit](https://github.com/TPOALOS/toolbox/tree/main/privacy/gitidentity-audit) · [logscrub](https://github.com/TPOALOS/toolbox/tree/main/privacy/logscrub) · [all 51 tools](https://tpoalos.github.io)

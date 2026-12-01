@@ -14,7 +14,7 @@ python3 headercheck.py example.com
 python3 headercheck.py https://staging.example.org https://www.example.org --timeout 5
 python3 headercheck.py -f my-sites.txt --json                 # one URL per line, # comments ok
 python3 headercheck.py example.com --fail-on LOW --min-severity MEDIUM
-# or: pip install git+https://github.com/TPOALOS/headercheck && headercheck example.com
+# or: pip install git+https://github.com/TPOALOS/toolbox#subdirectory=security/headercheck && headercheck example.com
 ```
 
 `--fail-on` sets the severity that makes the exit code `1` (default `MEDIUM`); `--min-severity` only hides lower findings
@@ -71,4 +71,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [jwtlint](https://github.com/TPOALOS/jwtlint) · [mailtriage](https://github.com/TPOALOS/mailtriage) · [urlcheck](https://github.com/TPOALOS/urlcheck) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [jwtlint](https://github.com/TPOALOS/toolbox/tree/main/security/jwtlint) · [mailtriage](https://github.com/TPOALOS/toolbox/tree/main/security/mailtriage) · [urlcheck](https://github.com/TPOALOS/toolbox/tree/main/security/urlcheck) · [all 51 tools](https://tpoalos.github.io)

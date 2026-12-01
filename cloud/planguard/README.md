@@ -110,4 +110,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [iamlint](https://github.com/TPOALOS/iamlint) · [apispec-lint](https://github.com/TPOALOS/apispec-lint) · [zonelint](https://github.com/TPOALOS/zonelint) · [all 61 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [iamlint](https://github.com/TPOALOS/toolbox/tree/main/cloud/iamlint) · [apispec-lint](https://github.com/TPOALOS/toolbox/tree/main/cloud/apispec-lint) · [zonelint](https://github.com/TPOALOS/toolbox/tree/main/cloud/zonelint) · [all 61 tools](https://tpoalos.github.io)

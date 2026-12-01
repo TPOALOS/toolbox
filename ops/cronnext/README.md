@@ -10,7 +10,7 @@ python3 cronnext.py "0 9 * * *" --tz UTC --show-in Europe/Istanbul     # when do
 python3 cronnext.py "*/7 * * * *" --summary                         # shortest/longest gap, runs per day
 crontab -l | python3 cronnext.py --crontab -                         # validate and explain every job
 python3 cronnext.py --crontab /etc/cron.d/backup --system --json     # system crontab (user column)
-# or: pip install git+https://github.com/TPOALOS/cronnext && cronnext "*/5 * * * *"
+# or: pip install git+https://github.com/TPOALOS/toolbox#subdirectory=ops/cronnext && cronnext "*/5 * * * *"
 ```
 
 Example output:
@@ -61,4 +61,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [dupefind](https://github.com/TPOALOS/dupefind) · [backupcheck](https://github.com/TPOALOS/backupcheck) · [jobwatch](https://github.com/TPOALOS/jobwatch) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [dupefind](https://github.com/TPOALOS/toolbox/tree/main/ops/dupefind) · [backupcheck](https://github.com/TPOALOS/toolbox/tree/main/ops/backupcheck) · [jobwatch](https://github.com/TPOALOS/toolbox/tree/main/ops/jobwatch) · [all 51 tools](https://tpoalos.github.io)

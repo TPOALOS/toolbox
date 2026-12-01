@@ -21,8 +21,8 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/TPOALOS/ohlcvlint"
-Issues = "https://github.com/TPOALOS/ohlcvlint/issues"
+Homepage = "https://github.com/TPOALOS/toolbox/tree/main/finance/ohlcvlint"
+Issues = "https://github.com/TPOALOS/toolbox/issues"
 
 [project.scripts]
 ohlcvlint = "ohlcvlint.cli:main"

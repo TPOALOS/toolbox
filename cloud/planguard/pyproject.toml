@@ -20,7 +20,7 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/TPOALOS/planguard"
+Homepage = "https://github.com/TPOALOS/toolbox/tree/main/cloud/planguard"
 
 [project.scripts]
 planguard = "planguard:main"

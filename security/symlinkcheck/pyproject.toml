@@ -20,7 +20,7 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/TPOALOS/symlinkcheck"
+Homepage = "https://github.com/TPOALOS/toolbox/tree/main/security/symlinkcheck"
 
 [project.scripts]
 symlinkcheck = "symlinkcheck:main"

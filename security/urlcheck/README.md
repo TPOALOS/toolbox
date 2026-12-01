@@ -13,7 +13,7 @@ python3 urlcheck.py "https://paypal.com@evil.example.net/login"
 python3 urlcheck.py http://3405803781/ https://paypa1.com
 pbpaste | python3 urlcheck.py              # one URL per line from stdin
 python3 urlcheck.py -f links.txt --json    # one URL per line, # comments ok; URLs stay defanged in the JSON
-# or: pip install git+https://github.com/TPOALOS/urlcheck && urlcheck 'https://paypa1.com'
+# or: pip install git+https://github.com/TPOALOS/toolbox#subdirectory=security/urlcheck && urlcheck 'https://paypa1.com'
 ```
 
 ### Wrapped links
@@ -73,4 +73,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [pathaudit](https://github.com/TPOALOS/pathaudit) · [symlinkcheck](https://github.com/TPOALOS/symlinkcheck) · [sudoers-audit](https://github.com/TPOALOS/sudoers-audit) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [pathaudit](https://github.com/TPOALOS/toolbox/tree/main/security/pathaudit) · [symlinkcheck](https://github.com/TPOALOS/toolbox/tree/main/security/symlinkcheck) · [sudoers-audit](https://github.com/TPOALOS/toolbox/tree/main/security/sudoers-audit) · [all 51 tools](https://tpoalos.github.io)

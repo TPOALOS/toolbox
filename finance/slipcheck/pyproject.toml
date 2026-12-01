@@ -21,8 +21,8 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/TPOALOS/slipcheck"
-Issues = "https://github.com/TPOALOS/slipcheck/issues"
+Homepage = "https://github.com/TPOALOS/toolbox/tree/main/finance/slipcheck"
+Issues = "https://github.com/TPOALOS/toolbox/issues"
 
 [project.scripts]
 slipcheck = "slipcheck.cli:main"

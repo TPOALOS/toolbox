@@ -31,7 +31,7 @@ IMG_2041.clean.jpg  [JPEG, 177 B]  metadata risk: NONE
 ## Install and use
 
 ```bash
-pip install git+https://github.com/TPOALOS/exifstrip          # or copy exifstrip.py
+pip install git+https://github.com/TPOALOS/toolbox#subdirectory=privacy/exifstrip          # or copy exifstrip.py
 exifstrip photo.jpg                          # report only; exit 1 if it holds location, camera or author data
 exifstrip photo.jpg --strip                  # writes photo.clean.jpg next to it
 exifstrip ~/Pictures/to-share -r -o ~/Pictures/clean          # a whole folder into another folder
@@ -79,4 +79,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [secretscan](https://github.com/TPOALOS/secretscan) · [githook-guard](https://github.com/TPOALOS/githook-guard) · [gitidentity-audit](https://github.com/TPOALOS/gitidentity-audit) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [secretscan](https://github.com/TPOALOS/toolbox/tree/main/privacy/secretscan) · [githook-guard](https://github.com/TPOALOS/toolbox/tree/main/privacy/githook-guard) · [gitidentity-audit](https://github.com/TPOALOS/toolbox/tree/main/privacy/gitidentity-audit) · [all 51 tools](https://tpoalos.github.io)

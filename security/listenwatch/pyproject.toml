@@ -20,7 +20,7 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/TPOALOS/listenwatch"
+Homepage = "https://github.com/TPOALOS/toolbox/tree/main/security/listenwatch"
 
 [project.scripts]
 listenwatch = "listenwatch:main"

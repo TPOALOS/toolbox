@@ -18,7 +18,7 @@ Offline, read-only, standard library only.
 ## Install and use
 
 ```bash
-pip install git+https://github.com/TPOALOS/injectscan          # or copy injectscan.py
+pip install git+https://github.com/TPOALOS/toolbox#subdirectory=ai/injectscan          # or copy injectscan.py
 injectscan page.html notes.md
 injectscan . --project            # only AI instruction files: CLAUDE.md, AGENTS.md, .cursorrules, skills, .claude/ ...
 injectscan docs/ -r --min-severity MEDIUM
@@ -63,4 +63,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [ctxpack](https://github.com/TPOALOS/ctxpack) · [tokcount](https://github.com/TPOALOS/tokcount) · [cmdguard](https://github.com/TPOALOS/cmdguard) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [ctxpack](https://github.com/TPOALOS/toolbox/tree/main/ai/ctxpack) · [tokcount](https://github.com/TPOALOS/toolbox/tree/main/ai/tokcount) · [cmdguard](https://github.com/TPOALOS/toolbox/tree/main/ai/cmdguard) · [all 51 tools](https://tpoalos.github.io)

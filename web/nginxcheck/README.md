@@ -84,4 +84,4 @@ cat site.conf | nginxcheck -
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [cookiecheck](https://github.com/TPOALOS/cookiecheck) · [mailauth-lint](https://github.com/TPOALOS/mailauth-lint) · [dmarc-report](https://github.com/TPOALOS/dmarc-report) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [cookiecheck](https://github.com/TPOALOS/toolbox/tree/main/web/cookiecheck) · [mailauth-lint](https://github.com/TPOALOS/toolbox/tree/main/web/mailauth-lint) · [dmarc-report](https://github.com/TPOALOS/toolbox/tree/main/web/dmarc-report) · [all 51 tools](https://tpoalos.github.io)

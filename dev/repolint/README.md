@@ -23,7 +23,7 @@ Offline and read-only; uses `git ls-files` so it judges what is actually committ
 ## Install and use
 
 ```bash
-pip install git+https://github.com/TPOALOS/repolint          # or copy repolint.py
+pip install git+https://github.com/TPOALOS/toolbox#subdirectory=dev/repolint          # or copy repolint.py
 repolint                                     # the current folder
 repolint ~/code/mytool ~/code/other
 repolint . --fail-on HIGH --min-severity MEDIUM
@@ -62,4 +62,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [gha-audit](https://github.com/TPOALOS/gha-audit) · [dockerfile-audit](https://github.com/TPOALOS/dockerfile-audit) · [reqpin](https://github.com/TPOALOS/reqpin) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [gha-audit](https://github.com/TPOALOS/toolbox/tree/main/dev/gha-audit) · [dockerfile-audit](https://github.com/TPOALOS/toolbox/tree/main/dev/dockerfile-audit) · [reqpin](https://github.com/TPOALOS/toolbox/tree/main/dev/reqpin) · [all 51 tools](https://tpoalos.github.io)

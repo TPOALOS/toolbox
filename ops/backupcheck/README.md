@@ -21,7 +21,7 @@ PROBLEM /backups/db
 ## Install and use
 
 ```bash
-pip install git+https://github.com/TPOALOS/backupcheck       # or just copy backupcheck.py
+pip install git+https://github.com/TPOALOS/toolbox#subdirectory=ops/backupcheck       # or just copy backupcheck.py
 backupcheck /backups/db                                       # default: newest must be under 26 hours old
 backupcheck /backups/db /backups/photos --max-age 8d --pattern '*.tar.zst' --min-count 4
 backupcheck /backups/db --verify --json
@@ -67,4 +67,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [jobwatch](https://github.com/TPOALOS/jobwatch) · [diskwatch](https://github.com/TPOALOS/diskwatch) · [expirywatch](https://github.com/TPOALOS/expirywatch) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [jobwatch](https://github.com/TPOALOS/toolbox/tree/main/ops/jobwatch) · [diskwatch](https://github.com/TPOALOS/toolbox/tree/main/ops/diskwatch) · [expirywatch](https://github.com/TPOALOS/toolbox/tree/main/ops/expirywatch) · [all 51 tools](https://tpoalos.github.io)

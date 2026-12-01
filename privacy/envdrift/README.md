@@ -14,7 +14,7 @@ python3 envdrift.py .env .env.production     # several targets
 python3 envdrift.py -e config/sample.env --strict -i "AWS_*"
 python3 envdrift.py .env --json            # key names only, never values
 python3 envdrift.py .env --suggest         # prints `KEY=` lines for the missing keys
-# or: pip install git+https://github.com/TPOALOS/envdrift && envdrift .env
+# or: pip install git+https://github.com/TPOALOS/toolbox#subdirectory=privacy/envdrift && envdrift .env
 ```
 
 Example output:
@@ -63,4 +63,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [pwlint](https://github.com/TPOALOS/pwlint) · [exifstrip](https://github.com/TPOALOS/exifstrip) · [secretscan](https://github.com/TPOALOS/secretscan) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [pwlint](https://github.com/TPOALOS/toolbox/tree/main/privacy/pwlint) · [exifstrip](https://github.com/TPOALOS/toolbox/tree/main/privacy/exifstrip) · [secretscan](https://github.com/TPOALOS/toolbox/tree/main/privacy/secretscan) · [all 51 tools](https://tpoalos.github.io)

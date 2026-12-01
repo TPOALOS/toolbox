@@ -20,7 +20,7 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/TPOALOS/permaudit"
+Homepage = "https://github.com/TPOALOS/toolbox/tree/main/security/permaudit"
 
 [project.scripts]
 permaudit = "permaudit:main"

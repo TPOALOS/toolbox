@@ -11,7 +11,7 @@ python3 gha_audit.py                       # defaults to .github/workflows
 python3 gha_audit.py path/to/ci.yml other-folder/ --min-severity MEDIUM
 python3 gha_audit.py --format json                 # machine-readable
 python3 gha_audit.py --format sarif > gha.sarif    # GitHub code scanning
-# or: pip install git+https://github.com/TPOALOS/gha-audit && gha-audit
+# or: pip install git+https://github.com/TPOALOS/toolbox#subdirectory=dev/gha-audit && gha-audit
 ```
 
 Example output:
@@ -82,4 +82,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [dockerfile-audit](https://github.com/TPOALOS/dockerfile-audit) · [reqpin](https://github.com/TPOALOS/reqpin) · [repolint](https://github.com/TPOALOS/repolint) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [dockerfile-audit](https://github.com/TPOALOS/toolbox/tree/main/dev/dockerfile-audit) · [reqpin](https://github.com/TPOALOS/toolbox/tree/main/dev/reqpin) · [repolint](https://github.com/TPOALOS/toolbox/tree/main/dev/repolint) · [all 51 tools](https://tpoalos.github.io)

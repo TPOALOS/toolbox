@@ -20,7 +20,7 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/TPOALOS/exifstrip"
+Homepage = "https://github.com/TPOALOS/toolbox/tree/main/privacy/exifstrip"
 
 [project.scripts]
 exifstrip = "exifstrip:main"

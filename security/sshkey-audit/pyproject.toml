@@ -20,7 +20,7 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/TPOALOS/sshkey-audit"
+Homepage = "https://github.com/TPOALOS/toolbox/tree/main/security/sshkey-audit"
 
 [project.scripts]
 sshkey-audit = "sshkey_audit:main"

@@ -110,4 +110,4 @@ Uses synthetic data only and temporary directories.
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [listenwatch](https://github.com/TPOALOS/listenwatch) · [sshcfg-audit](https://github.com/TPOALOS/sshcfg-audit) · [sshkey-audit](https://github.com/TPOALOS/sshkey-audit) · [all 61 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [listenwatch](https://github.com/TPOALOS/toolbox/tree/main/security/listenwatch) · [sshcfg-audit](https://github.com/TPOALOS/toolbox/tree/main/security/sshcfg-audit) · [sshkey-audit](https://github.com/TPOALOS/toolbox/tree/main/security/sshkey-audit) · [all 61 tools](https://tpoalos.github.io)

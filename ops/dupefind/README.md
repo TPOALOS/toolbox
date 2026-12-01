@@ -20,7 +20,7 @@ One file, standard library only.
 ## Install and use
 
 ```bash
-pip install git+https://github.com/TPOALOS/dupefind          # or copy dupefind.py
+pip install git+https://github.com/TPOALOS/toolbox#subdirectory=ops/dupefind          # or copy dupefind.py
 dupefind ~/Downloads ~/Documents
 dupefind . --min-size 1MB --top 20                   # the 20 groups that waste the most space
 dupefind /data --exclude node_modules --exclude '*.log' --one-file-system
@@ -58,4 +58,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [backupcheck](https://github.com/TPOALOS/backupcheck) · [jobwatch](https://github.com/TPOALOS/jobwatch) · [diskwatch](https://github.com/TPOALOS/diskwatch) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [backupcheck](https://github.com/TPOALOS/toolbox/tree/main/ops/backupcheck) · [jobwatch](https://github.com/TPOALOS/toolbox/tree/main/ops/jobwatch) · [diskwatch](https://github.com/TPOALOS/toolbox/tree/main/ops/diskwatch) · [all 51 tools](https://tpoalos.github.io)

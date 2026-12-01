@@ -24,7 +24,7 @@ zcat /var/log/auth.log.2.gz | python3 authlog_summary.py -
 python3 authlog_summary.py /var/log/auth.log --by-subnet --ignore 192.0.2.0/24 --ignore 2001:db8::1
 python3 authlog_summary.py /var/log/auth.log --json
 journalctl -u ssh -o short-iso | python3 authlog_summary.py -
-# or: pip install git+https://github.com/TPOALOS/authlog-summary && authlog-summary /var/log/auth.log
+# or: pip install git+https://github.com/TPOALOS/toolbox#subdirectory=security/authlog-summary && authlog-summary /var/log/auth.log
 ```
 
 `--ignore` leaves your own addresses or networks (monitoring, jump hosts) out of every count.
@@ -49,4 +49,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [fimcheck](https://github.com/TPOALOS/fimcheck) · [permaudit](https://github.com/TPOALOS/permaudit) · [headercheck](https://github.com/TPOALOS/headercheck) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [fimcheck](https://github.com/TPOALOS/toolbox/tree/main/security/fimcheck) · [permaudit](https://github.com/TPOALOS/toolbox/tree/main/security/permaudit) · [headercheck](https://github.com/TPOALOS/toolbox/tree/main/security/headercheck) · [all 51 tools](https://tpoalos.github.io)

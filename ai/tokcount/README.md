@@ -23,7 +23,7 @@ By extension:
 ## Install and use
 
 ```bash
-pip install git+https://github.com/TPOALOS/tokcount          # or copy tokcount.py
+pip install git+https://github.com/TPOALOS/toolbox#subdirectory=ai/tokcount          # or copy tokcount.py
 tokcount prompt.txt
 cat big.log | tokcount -                                     # stdin
 tokcount src/ --top 10 --by-ext --exclude '*.lock'
@@ -70,4 +70,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [cmdguard](https://github.com/TPOALOS/cmdguard) · [mcpaudit](https://github.com/TPOALOS/mcpaudit) · [injectscan](https://github.com/TPOALOS/injectscan) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [cmdguard](https://github.com/TPOALOS/toolbox/tree/main/ai/cmdguard) · [mcpaudit](https://github.com/TPOALOS/toolbox/tree/main/ai/mcpaudit) · [injectscan](https://github.com/TPOALOS/toolbox/tree/main/ai/injectscan) · [all 51 tools](https://tpoalos.github.io)

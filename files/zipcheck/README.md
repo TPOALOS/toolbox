@@ -96,4 +96,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [csvguard](https://github.com/TPOALOS/csvguard) · [trojansrc](https://github.com/TPOALOS/trojansrc) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [csvguard](https://github.com/TPOALOS/toolbox/tree/main/files/csvguard) · [trojansrc](https://github.com/TPOALOS/toolbox/tree/main/files/trojansrc) · [all 51 tools](https://tpoalos.github.io)

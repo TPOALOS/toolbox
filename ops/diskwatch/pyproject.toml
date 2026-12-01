@@ -20,7 +20,7 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/TPOALOS/diskwatch"
+Homepage = "https://github.com/TPOALOS/toolbox/tree/main/ops/diskwatch"
 
 [project.scripts]
 diskwatch = "diskwatch:main"

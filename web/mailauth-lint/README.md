@@ -71,4 +71,4 @@ Exit codes: `0` nothing at or above `--fail-on`, `1` findings at or above `--fai
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [dmarc-report](https://github.com/TPOALOS/dmarc-report) · [nginxcheck](https://github.com/TPOALOS/nginxcheck) · [cookiecheck](https://github.com/TPOALOS/cookiecheck) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [dmarc-report](https://github.com/TPOALOS/toolbox/tree/main/web/dmarc-report) · [nginxcheck](https://github.com/TPOALOS/toolbox/tree/main/web/nginxcheck) · [cookiecheck](https://github.com/TPOALOS/toolbox/tree/main/web/cookiecheck) · [all 51 tools](https://tpoalos.github.io)

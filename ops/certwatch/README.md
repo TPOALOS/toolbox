@@ -12,7 +12,7 @@ python3 certwatch.py example.com
 python3 certwatch.py example.com:8443 internal.example.org
 python3 certwatch.py -f hosts.txt --warn 45 --crit 10
 python3 certwatch.py -f hosts.txt --json --workers 16 --timeout 5
-# or: pip install git+https://github.com/TPOALOS/certwatch && certwatch example.com
+# or: pip install git+https://github.com/TPOALOS/toolbox#subdirectory=ops/certwatch && certwatch example.com
 ```
 
 `hosts.txt` holds one `host` or `host:port` per line; `#` starts a comment.
@@ -40,4 +40,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [cronnext](https://github.com/TPOALOS/cronnext) · [dupefind](https://github.com/TPOALOS/dupefind) · [backupcheck](https://github.com/TPOALOS/backupcheck) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [cronnext](https://github.com/TPOALOS/toolbox/tree/main/ops/cronnext) · [dupefind](https://github.com/TPOALOS/toolbox/tree/main/ops/dupefind) · [backupcheck](https://github.com/TPOALOS/toolbox/tree/main/ops/backupcheck) · [all 51 tools](https://tpoalos.github.io)

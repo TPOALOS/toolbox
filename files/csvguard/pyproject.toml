@@ -20,7 +20,7 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/TPOALOS/csvguard"
+Homepage = "https://github.com/TPOALOS/toolbox/tree/main/files/csvguard"
 
 [project.scripts]
 csvguard = "csvguard:main"

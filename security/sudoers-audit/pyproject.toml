@@ -19,7 +19,7 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/TPOALOS/sudoers-audit"
+Homepage = "https://github.com/TPOALOS/toolbox/tree/main/security/sudoers-audit"
 
 [project.scripts]
 sudoers-audit = "sudoers_audit:main"

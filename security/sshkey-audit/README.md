@@ -14,7 +14,7 @@ findings to keys (compare with `ssh-keygen -lf <key>`).
 python3 sshkey_audit.py                 # audits ~/.ssh
 python3 sshkey_audit.py ~/.ssh/id_ed25519 /path/to/authorized_keys
 python3 sshkey_audit.py ~/.ssh --json
-# or: pip install git+https://github.com/TPOALOS/sshkey-audit && sshkey-audit
+# or: pip install git+https://github.com/TPOALOS/toolbox#subdirectory=security/sshkey-audit && sshkey-audit
 ```
 
 Suggested fix commands are shell-quoted, so a path with spaces or `$(...)` in it stays inert if you paste the command.
@@ -66,4 +66,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [authlog-summary](https://github.com/TPOALOS/authlog-summary) · [fimcheck](https://github.com/TPOALOS/fimcheck) · [permaudit](https://github.com/TPOALOS/permaudit) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [authlog-summary](https://github.com/TPOALOS/toolbox/tree/main/security/authlog-summary) · [fimcheck](https://github.com/TPOALOS/toolbox/tree/main/security/fimcheck) · [permaudit](https://github.com/TPOALOS/toolbox/tree/main/security/permaudit) · [all 51 tools](https://tpoalos.github.io)

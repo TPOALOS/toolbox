@@ -104,4 +104,4 @@ MIT licensed.
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [exifstrip](https://github.com/TPOALOS/exifstrip) · [secretscan](https://github.com/TPOALOS/secretscan) · [githook-guard](https://github.com/TPOALOS/githook-guard) · [all 61 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [exifstrip](https://github.com/TPOALOS/toolbox/tree/main/privacy/exifstrip) · [secretscan](https://github.com/TPOALOS/toolbox/tree/main/privacy/secretscan) · [githook-guard](https://github.com/TPOALOS/toolbox/tree/main/privacy/githook-guard) · [all 61 tools](https://tpoalos.github.io)

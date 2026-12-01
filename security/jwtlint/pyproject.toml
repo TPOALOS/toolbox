@@ -20,7 +20,7 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/TPOALOS/jwtlint"
+Homepage = "https://github.com/TPOALOS/toolbox/tree/main/security/jwtlint"
 
 [project.scripts]
 jwtlint = "jwtlint:main"

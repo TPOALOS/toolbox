@@ -20,7 +20,7 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/TPOALOS/trojansrc"
+Homepage = "https://github.com/TPOALOS/toolbox/tree/main/files/trojansrc"
 
 [project.scripts]
 trojansrc = "trojansrc:main"

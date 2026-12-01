@@ -20,7 +20,7 @@ Read-only. One file, standard library only.
 ## Install and use
 
 ```bash
-pip install git+https://github.com/TPOALOS/diskwatch          # or copy diskwatch.py
+pip install git+https://github.com/TPOALOS/toolbox#subdirectory=ops/diskwatch          # or copy diskwatch.py
 diskwatch                                   # / and your home (if it is a different filesystem)
 diskwatch /var /data --warn 75 --crit 90
 diskwatch /data --history /var/lib/diskwatch.jsonl            # run it from cron to get the forecast
@@ -65,4 +65,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [expirywatch](https://github.com/TPOALOS/expirywatch) · [certwatch](https://github.com/TPOALOS/certwatch) · [cronnext](https://github.com/TPOALOS/cronnext) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [expirywatch](https://github.com/TPOALOS/toolbox/tree/main/ops/expirywatch) · [certwatch](https://github.com/TPOALOS/toolbox/tree/main/ops/certwatch) · [cronnext](https://github.com/TPOALOS/toolbox/tree/main/ops/cronnext) · [all 51 tools](https://tpoalos.github.io)

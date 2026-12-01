@@ -22,7 +22,7 @@ Everything stays on your machine. One file, standard library only.
 ## Install and use
 
 ```bash
-pip install git+https://github.com/TPOALOS/expirywatch          # or copy expirywatch.py
+pip install git+https://github.com/TPOALOS/toolbox#subdirectory=ops/expirywatch          # or copy expirywatch.py
 expirywatch add 2027-06-30 "Health insurance" --every 1y
 expirywatch check                       # only what is due soon; exit 1 if anything is
 expirywatch check --all
@@ -65,4 +65,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [certwatch](https://github.com/TPOALOS/certwatch) · [cronnext](https://github.com/TPOALOS/cronnext) · [dupefind](https://github.com/TPOALOS/dupefind) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [certwatch](https://github.com/TPOALOS/toolbox/tree/main/ops/certwatch) · [cronnext](https://github.com/TPOALOS/toolbox/tree/main/ops/cronnext) · [dupefind](https://github.com/TPOALOS/toolbox/tree/main/ops/dupefind) · [all 51 tools](https://tpoalos.github.io)

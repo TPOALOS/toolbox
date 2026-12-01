@@ -26,7 +26,7 @@ STRONG: about 118 bits, 18 characters; an offline attacker needs roughly longer 
 ## Install and use
 
 ```bash
-pip install git+https://github.com/TPOALOS/pwlint          # or copy pwlint.py
+pip install git+https://github.com/TPOALOS/toolbox#subdirectory=privacy/pwlint          # or copy pwlint.py
 pwlint check                         # hidden prompt
 pwlint check --stdin < file          # first line of stdin
 pwlint check --min-bits 80           # exit 1 if weaker (for scripts)
@@ -72,4 +72,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [exifstrip](https://github.com/TPOALOS/exifstrip) · [secretscan](https://github.com/TPOALOS/secretscan) · [githook-guard](https://github.com/TPOALOS/githook-guard) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [exifstrip](https://github.com/TPOALOS/toolbox/tree/main/privacy/exifstrip) · [secretscan](https://github.com/TPOALOS/toolbox/tree/main/privacy/secretscan) · [githook-guard](https://github.com/TPOALOS/toolbox/tree/main/privacy/githook-guard) · [all 51 tools](https://tpoalos.github.io)

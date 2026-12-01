@@ -21,7 +21,7 @@ One file, standard library only.
 ## Install and use
 
 ```bash
-pip install git+https://github.com/TPOALOS/listenwatch          # or copy listenwatch.py
+pip install git+https://github.com/TPOALOS/toolbox#subdirectory=security/listenwatch          # or copy listenwatch.py
 listenwatch                              # network-reachable listeners; exit 1 if any is unexpected
 listenwatch --allow 22,443               # ports you expect to be open
 listenwatch --all                        # also the ones that are local-only
@@ -70,4 +70,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [sshcfg-audit](https://github.com/TPOALOS/sshcfg-audit) · [sshkey-audit](https://github.com/TPOALOS/sshkey-audit) · [authlog-summary](https://github.com/TPOALOS/authlog-summary) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [sshcfg-audit](https://github.com/TPOALOS/toolbox/tree/main/security/sshcfg-audit) · [sshkey-audit](https://github.com/TPOALOS/toolbox/tree/main/security/sshkey-audit) · [authlog-summary](https://github.com/TPOALOS/toolbox/tree/main/security/authlog-summary) · [all 51 tools](https://tpoalos.github.io)

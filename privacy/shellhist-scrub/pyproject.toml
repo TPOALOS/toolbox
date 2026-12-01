@@ -20,7 +20,7 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/TPOALOS/shellhist-scrub"
+Homepage = "https://github.com/TPOALOS/toolbox/tree/main/privacy/shellhist-scrub"
 
 [project.scripts]
 shellhist-scrub = "shellhist_scrub:main"

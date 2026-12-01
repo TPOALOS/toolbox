@@ -20,7 +20,7 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/TPOALOS/cmdguard"
+Homepage = "https://github.com/TPOALOS/toolbox/tree/main/ai/cmdguard"
 
 [project.scripts]
 cmdguard = "cmdguard:main"

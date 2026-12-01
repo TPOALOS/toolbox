@@ -20,7 +20,7 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/TPOALOS/fimcheck"
+Homepage = "https://github.com/TPOALOS/toolbox/tree/main/security/fimcheck"
 
 [project.scripts]
 fimcheck = "fimcheck:main"

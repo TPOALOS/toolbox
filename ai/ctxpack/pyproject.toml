@@ -20,7 +20,7 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/TPOALOS/ctxpack"
+Homepage = "https://github.com/TPOALOS/toolbox/tree/main/ai/ctxpack"
 
 [project.scripts]
 ctxpack = "ctxpack:main"

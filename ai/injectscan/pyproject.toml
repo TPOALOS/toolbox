@@ -20,7 +20,7 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/TPOALOS/injectscan"
+Homepage = "https://github.com/TPOALOS/toolbox/tree/main/ai/injectscan"
 
 [project.scripts]
 injectscan = "injectscan:main"

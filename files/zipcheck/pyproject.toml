@@ -20,7 +20,7 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/TPOALOS/zipcheck"
+Homepage = "https://github.com/TPOALOS/toolbox/tree/main/files/zipcheck"
 
 [project.scripts]
 zipcheck = "zipcheck:main"

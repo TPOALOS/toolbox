@@ -20,7 +20,7 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/TPOALOS/dockerfile-audit"
+Homepage = "https://github.com/TPOALOS/toolbox/tree/main/dev/dockerfile-audit"
 
 [project.scripts]
 dockerfile-audit = "dockerfile_audit:main"

@@ -20,7 +20,7 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/TPOALOS/pwlint"
+Homepage = "https://github.com/TPOALOS/toolbox/tree/main/privacy/pwlint"
 
 [project.scripts]
 pwlint = "pwlint:main"

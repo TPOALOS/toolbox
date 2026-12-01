@@ -220,7 +220,7 @@ def to_sarif(results):
         "version": "2.1.0",
         "runs": [{
             "tool": {"driver": {"name": "reqpin", "version": __version__,
-                                "informationUri": "https://github.com/TPOALOS/reqpin",
+                                "informationUri": "https://github.com/TPOALOS/toolbox/tree/main/dev/reqpin",
                                 "rules": [{"id": r, "shortDescription": {"text": r}} for r in rules]}},
             "results": [{
                 "ruleId": r["rule"], "level": level[r["severity"]],

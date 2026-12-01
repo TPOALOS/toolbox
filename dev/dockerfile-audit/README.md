@@ -10,7 +10,7 @@ One file, standard library only.
 python3 dockerfile_audit.py                      # ./Dockerfile
 python3 dockerfile_audit.py services/api/Dockerfile Dockerfile.dev --min-severity MEDIUM
 python3 dockerfile_audit.py --format json          # or --format sarif for GitHub code scanning
-# or: pip install git+https://github.com/TPOALOS/dockerfile-audit && dockerfile-audit
+# or: pip install git+https://github.com/TPOALOS/toolbox#subdirectory=dev/dockerfile-audit && dockerfile-audit
 ```
 
 Example output:
@@ -78,4 +78,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [reqpin](https://github.com/TPOALOS/reqpin) · [repolint](https://github.com/TPOALOS/repolint) · [gha-audit](https://github.com/TPOALOS/gha-audit) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [reqpin](https://github.com/TPOALOS/toolbox/tree/main/dev/reqpin) · [repolint](https://github.com/TPOALOS/toolbox/tree/main/dev/repolint) · [gha-audit](https://github.com/TPOALOS/toolbox/tree/main/dev/gha-audit) · [all 51 tools](https://tpoalos.github.io)

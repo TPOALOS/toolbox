@@ -150,4 +150,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [pocketledger](https://github.com/TPOALOS/pocketledger) · [hostguard](https://github.com/TPOALOS/hostguard) · [portlens](https://github.com/TPOALOS/portlens) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [pocketledger](https://github.com/TPOALOS/toolbox/tree/main/apps/pocketledger) · [hostguard](https://github.com/TPOALOS/hostguard) · [portlens](https://github.com/TPOALOS/toolbox/tree/main/apps/portlens) · [all 51 tools](https://tpoalos.github.io)

@@ -1,6 +1,5 @@
 # strategy-graveyard
 
-[![tests](https://github.com/TPOALOS/strategy-graveyard/actions/workflows/tests.yml/badge.svg)](https://github.com/TPOALOS/strategy-graveyard/actions/workflows/tests.yml)
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![python](https://img.shields.io/badge/python-3.9%2B-blue)
 ![dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)

@@ -20,7 +20,7 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/TPOALOS/gitidentity-audit"
+Homepage = "https://github.com/TPOALOS/toolbox/tree/main/privacy/gitidentity-audit"
 
 [project.scripts]
 gitidentity-audit = "gitidentity_audit:main"

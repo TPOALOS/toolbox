@@ -13,7 +13,7 @@ python3 shellhist_scrub.py ~/.zsh_history  # a specific file
 python3 shellhist_scrub.py --scrub         # mask the values in place
 python3 shellhist_scrub.py --json          # machine-readable report (secret values stay masked)
 python3 shellhist_scrub.py --list-rules
-# or: pip install git+https://github.com/TPOALOS/shellhist-scrub && shellhist-scrub
+# or: pip install git+https://github.com/TPOALOS/toolbox#subdirectory=privacy/shellhist-scrub && shellhist-scrub
 ```
 
 Report-only is the default and never modifies anything. Example output (values are
@@ -65,4 +65,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [envdrift](https://github.com/TPOALOS/envdrift) · [pwlint](https://github.com/TPOALOS/pwlint) · [exifstrip](https://github.com/TPOALOS/exifstrip) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [envdrift](https://github.com/TPOALOS/toolbox/tree/main/privacy/envdrift) · [pwlint](https://github.com/TPOALOS/toolbox/tree/main/privacy/pwlint) · [exifstrip](https://github.com/TPOALOS/toolbox/tree/main/privacy/exifstrip) · [all 51 tools](https://tpoalos.github.io)

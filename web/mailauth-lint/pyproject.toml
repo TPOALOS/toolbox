@@ -20,7 +20,7 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/TPOALOS/mailauth-lint"
+Homepage = "https://github.com/TPOALOS/toolbox/tree/main/web/mailauth-lint"
 
 [project.scripts]
 mailauth-lint = "mailauth_lint:main"

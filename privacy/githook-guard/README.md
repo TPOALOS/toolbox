@@ -9,7 +9,7 @@ something looks wrong. One file, standard library only (requires the `git` comma
 ```bash
 cd your-repo
 python3 /path/to/githook_guard.py install
-# or: pip install git+https://github.com/TPOALOS/githook-guard && githook-guard install
+# or: pip install git+https://github.com/TPOALOS/toolbox#subdirectory=privacy/githook-guard && githook-guard install
 ```
 
 This copies the tool into `.git/hooks/` and creates a `pre-commit` hook, so it keeps
@@ -69,4 +69,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [gitidentity-audit](https://github.com/TPOALOS/gitidentity-audit) · [logscrub](https://github.com/TPOALOS/logscrub) · [shellhist-scrub](https://github.com/TPOALOS/shellhist-scrub) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [gitidentity-audit](https://github.com/TPOALOS/toolbox/tree/main/privacy/gitidentity-audit) · [logscrub](https://github.com/TPOALOS/toolbox/tree/main/privacy/logscrub) · [shellhist-scrub](https://github.com/TPOALOS/toolbox/tree/main/privacy/shellhist-scrub) · [all 51 tools](https://tpoalos.github.io)

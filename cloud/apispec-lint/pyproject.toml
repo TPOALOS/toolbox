@@ -20,7 +20,7 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/TPOALOS/apispec-lint"
+Homepage = "https://github.com/TPOALOS/toolbox/tree/main/cloud/apispec-lint"
 
 [project.scripts]
 apispec-lint = "apispec_lint:main"

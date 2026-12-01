@@ -12,7 +12,7 @@ One file, standard library only.
 python3 mailtriage.py message.eml
 pbpaste | python3 mailtriage.py -          # macOS: headers from the clipboard
 python3 mailtriage.py a.eml b.eml --json   # several messages, machine-readable
-# or: pip install git+https://github.com/TPOALOS/mailtriage && mailtriage message.eml
+# or: pip install git+https://github.com/TPOALOS/toolbox#subdirectory=security/mailtriage && mailtriage message.eml
 ```
 
 Example output (abridged):
@@ -66,4 +66,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [urlcheck](https://github.com/TPOALOS/urlcheck) · [pathaudit](https://github.com/TPOALOS/pathaudit) · [symlinkcheck](https://github.com/TPOALOS/symlinkcheck) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [urlcheck](https://github.com/TPOALOS/toolbox/tree/main/security/urlcheck) · [pathaudit](https://github.com/TPOALOS/toolbox/tree/main/security/pathaudit) · [symlinkcheck](https://github.com/TPOALOS/toolbox/tree/main/security/symlinkcheck) · [all 51 tools](https://tpoalos.github.io)

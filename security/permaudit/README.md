@@ -25,7 +25,7 @@ python3 permaudit.py --min-severity HIGH /srv/app
 python3 permaudit.py ~/projects --exclude vendor --exclude '*.generated'
 python3 permaudit.py ~/.ssh --show-fix        # prints chmod commands, never runs them
 python3 permaudit.py /srv/app --json
-# or: pip install git+https://github.com/TPOALOS/permaudit && permaudit ~/projects
+# or: pip install git+https://github.com/TPOALOS/toolbox#subdirectory=security/permaudit && permaudit ~/projects
 ```
 
 Example with `--show-fix`:
@@ -51,4 +51,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [headercheck](https://github.com/TPOALOS/headercheck) · [jwtlint](https://github.com/TPOALOS/jwtlint) · [mailtriage](https://github.com/TPOALOS/mailtriage) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [headercheck](https://github.com/TPOALOS/toolbox/tree/main/security/headercheck) · [jwtlint](https://github.com/TPOALOS/toolbox/tree/main/security/jwtlint) · [mailtriage](https://github.com/TPOALOS/toolbox/tree/main/security/mailtriage) · [all 51 tools](https://tpoalos.github.io)

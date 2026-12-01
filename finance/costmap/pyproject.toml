@@ -21,8 +21,8 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/TPOALOS/costmap"
-Issues = "https://github.com/TPOALOS/costmap/issues"
+Homepage = "https://github.com/TPOALOS/toolbox/tree/main/finance/costmap"
+Issues = "https://github.com/TPOALOS/toolbox/issues"
 
 [project.scripts]
 costmap = "costmap.cli:main"

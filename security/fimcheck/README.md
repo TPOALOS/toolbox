@@ -12,7 +12,7 @@ python3 fimcheck.py check /etc/myapp -b baseline.json
 python3 fimcheck.py check /srv/site -b baseline.json -x node_modules -x "*.log"
 python3 fimcheck.py check /etc/myapp -b baseline.json --json      # machine-readable
 python3 fimcheck.py update /etc/myapp -b baseline.json            # after you reviewed the changes
-# or: pip install git+https://github.com/TPOALOS/fimcheck && fimcheck check ...
+# or: pip install git+https://github.com/TPOALOS/toolbox#subdirectory=security/fimcheck && fimcheck check ...
 ```
 
 Output lines look like `MODIFIED  conf/app.ini`; the labels are `ADDED`, `REMOVED`, `MODIFIED`, `MODE_CHANGED` and
@@ -40,4 +40,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [permaudit](https://github.com/TPOALOS/permaudit) · [headercheck](https://github.com/TPOALOS/headercheck) · [jwtlint](https://github.com/TPOALOS/jwtlint) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [permaudit](https://github.com/TPOALOS/toolbox/tree/main/security/permaudit) · [headercheck](https://github.com/TPOALOS/toolbox/tree/main/security/headercheck) · [jwtlint](https://github.com/TPOALOS/toolbox/tree/main/security/jwtlint) · [all 51 tools](https://tpoalos.github.io)

@@ -20,7 +20,7 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/TPOALOS/npmscan"
+Homepage = "https://github.com/TPOALOS/toolbox/tree/main/dev/npmscan"
 
 [project.scripts]
 npmscan = "npmscan:main"

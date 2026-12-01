@@ -20,7 +20,7 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/TPOALOS/authlog-summary"
+Homepage = "https://github.com/TPOALOS/toolbox/tree/main/security/authlog-summary"
 
 [project.scripts]
 authlog-summary = "authlog_summary:main"

@@ -20,7 +20,7 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/TPOALOS/gha-audit"
+Homepage = "https://github.com/TPOALOS/toolbox/tree/main/dev/gha-audit"
 
 [project.scripts]
 gha-audit = "gha_audit:main"

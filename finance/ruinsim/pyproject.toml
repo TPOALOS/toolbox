@@ -21,8 +21,8 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/TPOALOS/ruinsim"
-Issues = "https://github.com/TPOALOS/ruinsim/issues"
+Homepage = "https://github.com/TPOALOS/toolbox/tree/main/finance/ruinsim"
+Issues = "https://github.com/TPOALOS/toolbox/issues"
 
 [project.scripts]
 ruinsim = "ruinsim.cli:main"

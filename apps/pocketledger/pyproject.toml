@@ -21,8 +21,8 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/TPOALOS/pocketledger"
-Issues = "https://github.com/TPOALOS/pocketledger/issues"
+Homepage = "https://github.com/TPOALOS/toolbox/tree/main/apps/pocketledger"
+Issues = "https://github.com/TPOALOS/toolbox/issues"
 
 [project.scripts]
 pocketledger = "pocketledger.cli:main"

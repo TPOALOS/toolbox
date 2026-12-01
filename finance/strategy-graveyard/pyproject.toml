@@ -21,8 +21,8 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/TPOALOS/strategy-graveyard"
-Issues = "https://github.com/TPOALOS/strategy-graveyard/issues"
+Homepage = "https://github.com/TPOALOS/toolbox/tree/main/finance/strategy-graveyard"
+Issues = "https://github.com/TPOALOS/toolbox/issues"
 
 [project.scripts]
 graveyard = "graveyard.cli:main"

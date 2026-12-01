@@ -20,7 +20,7 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/TPOALOS/repolint"
+Homepage = "https://github.com/TPOALOS/toolbox/tree/main/dev/repolint"
 
 [project.scripts]
 repolint = "repolint:main"

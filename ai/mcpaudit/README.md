@@ -24,7 +24,7 @@ Offline and read-only: it **never starts a server and never contacts a URL**. St
 ## Install and use
 
 ```bash
-pip install git+https://github.com/TPOALOS/mcpaudit          # or copy mcpaudit.py
+pip install git+https://github.com/TPOALOS/toolbox#subdirectory=ai/mcpaudit          # or copy mcpaudit.py
 mcpaudit                       # looks in the usual places for Claude Code, Claude Desktop, Cursor, Windsurf, VS Code
 mcpaudit .mcp.json ~/.claude.json
 mcpaudit .mcp.json --json --min-severity MEDIUM
@@ -61,4 +61,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [injectscan](https://github.com/TPOALOS/injectscan) · [ctxpack](https://github.com/TPOALOS/ctxpack) · [tokcount](https://github.com/TPOALOS/tokcount) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [injectscan](https://github.com/TPOALOS/toolbox/tree/main/ai/injectscan) · [ctxpack](https://github.com/TPOALOS/toolbox/tree/main/ai/ctxpack) · [tokcount](https://github.com/TPOALOS/toolbox/tree/main/ai/tokcount) · [all 51 tools](https://tpoalos.github.io)

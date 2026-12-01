@@ -20,7 +20,7 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/TPOALOS/tokcount"
+Homepage = "https://github.com/TPOALOS/toolbox/tree/main/ai/tokcount"
 
 [project.scripts]
 tokcount = "tokcount:main"

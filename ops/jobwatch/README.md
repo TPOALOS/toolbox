@@ -18,7 +18,7 @@ No server, no account, nothing sent anywhere: a small JSON file per job. One fil
 ## Install and use
 
 ```bash
-pip install git+https://github.com/TPOALOS/jobwatch          # or copy jobwatch.py
+pip install git+https://github.com/TPOALOS/toolbox#subdirectory=ops/jobwatch          # or copy jobwatch.py
 ```
 
 In your crontab, put `jobwatch run NAME --` in front of the command:
@@ -70,4 +70,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [diskwatch](https://github.com/TPOALOS/diskwatch) · [expirywatch](https://github.com/TPOALOS/expirywatch) · [certwatch](https://github.com/TPOALOS/certwatch) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [diskwatch](https://github.com/TPOALOS/toolbox/tree/main/ops/diskwatch) · [expirywatch](https://github.com/TPOALOS/toolbox/tree/main/ops/expirywatch) · [certwatch](https://github.com/TPOALOS/toolbox/tree/main/ops/certwatch) · [all 51 tools](https://tpoalos.github.io)

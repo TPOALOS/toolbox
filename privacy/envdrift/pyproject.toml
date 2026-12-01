@@ -20,7 +20,7 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/TPOALOS/envdrift"
+Homepage = "https://github.com/TPOALOS/toolbox/tree/main/privacy/envdrift"
 
 [project.scripts]
 envdrift = "envdrift:main"

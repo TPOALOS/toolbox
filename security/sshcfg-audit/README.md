@@ -11,7 +11,7 @@ python3 sshcfg_audit.py                      # /etc/ssh/sshd_config and ~/.ssh/c
 python3 sshcfg_audit.py /etc/ssh/sshd_config
 python3 sshcfg_audit.py ./my_config --type ssh --min-severity MEDIUM
 python3 sshcfg_audit.py /etc/ssh/sshd_config --json
-# or: pip install git+https://github.com/TPOALOS/sshcfg-audit && sshcfg-audit /etc/ssh/sshd_config
+# or: pip install git+https://github.com/TPOALOS/toolbox#subdirectory=security/sshcfg-audit && sshcfg-audit /etc/ssh/sshd_config
 ```
 
 On Debian/Ubuntu `sshd_config` starts with `Include /etc/ssh/sshd_config.d/*.conf`, and a file there can silently re-enable
@@ -69,4 +69,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [sshkey-audit](https://github.com/TPOALOS/sshkey-audit) · [authlog-summary](https://github.com/TPOALOS/authlog-summary) · [fimcheck](https://github.com/TPOALOS/fimcheck) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [sshkey-audit](https://github.com/TPOALOS/toolbox/tree/main/security/sshkey-audit) · [authlog-summary](https://github.com/TPOALOS/toolbox/tree/main/security/authlog-summary) · [fimcheck](https://github.com/TPOALOS/toolbox/tree/main/security/fimcheck) · [all 51 tools](https://tpoalos.github.io)

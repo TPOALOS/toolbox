@@ -20,7 +20,7 @@ python3 gitidentity_audit.py ./my-repo --allow-domain mycompany.com
 python3 gitidentity_audit.py ~/projects --replace-name "me" \
     --replace-email "12345+me@users.noreply.github.com"
 python3 gitidentity_audit.py ~/projects --json --fail-on-config
-# or: pip install git+https://github.com/TPOALOS/gitidentity-audit && gitidentity-audit ~/projects
+# or: pip install git+https://github.com/TPOALOS/toolbox#subdirectory=privacy/gitidentity-audit && gitidentity-audit ~/projects
 ```
 
 Example output:
@@ -63,4 +63,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [logscrub](https://github.com/TPOALOS/logscrub) · [shellhist-scrub](https://github.com/TPOALOS/shellhist-scrub) · [envdrift](https://github.com/TPOALOS/envdrift) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [logscrub](https://github.com/TPOALOS/toolbox/tree/main/privacy/logscrub) · [shellhist-scrub](https://github.com/TPOALOS/toolbox/tree/main/privacy/shellhist-scrub) · [envdrift](https://github.com/TPOALOS/toolbox/tree/main/privacy/envdrift) · [all 51 tools](https://tpoalos.github.io)

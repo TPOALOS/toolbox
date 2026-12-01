@@ -12,7 +12,7 @@ python3 reqpin.py                          # ./requirements.txt
 python3 reqpin.py requirements.txt dev-requirements.txt --min-severity MEDIUM
 python3 reqpin.py requirements.txt --allow my-custom-lib
 python3 reqpin.py --format json                 # or --format sarif
-# or: pip install git+https://github.com/TPOALOS/reqpin && reqpin
+# or: pip install git+https://github.com/TPOALOS/toolbox#subdirectory=dev/reqpin && reqpin
 ```
 
 Example output:
@@ -76,4 +76,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [repolint](https://github.com/TPOALOS/repolint) · [gha-audit](https://github.com/TPOALOS/gha-audit) · [dockerfile-audit](https://github.com/TPOALOS/dockerfile-audit) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [repolint](https://github.com/TPOALOS/toolbox/tree/main/dev/repolint) · [gha-audit](https://github.com/TPOALOS/toolbox/tree/main/dev/gha-audit) · [dockerfile-audit](https://github.com/TPOALOS/toolbox/tree/main/dev/dockerfile-audit) · [all 51 tools](https://tpoalos.github.io)

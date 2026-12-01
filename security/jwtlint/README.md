@@ -17,7 +17,7 @@ python3 jwtlint.py "$TOKEN" --show        # also print decoded header and payloa
 python3 jwtlint.py "$TOKEN" --json        # machine-readable
 python3 jwtlint.py -f tokens.txt          # one token per line, # comments ok (stdin works too)
 python3 jwtlint.py "$TOKEN" --now 1700000000   # judge expiry as of another moment
-# or: pip install git+https://github.com/TPOALOS/jwtlint && jwtlint "$TOKEN"
+# or: pip install git+https://github.com/TPOALOS/toolbox#subdirectory=security/jwtlint && jwtlint "$TOKEN"
 ```
 
 With several tokens the exit code is the worst result (`2` if any input is not a JWT, else `1` if any has findings).
@@ -71,4 +71,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [mailtriage](https://github.com/TPOALOS/mailtriage) · [urlcheck](https://github.com/TPOALOS/urlcheck) · [pathaudit](https://github.com/TPOALOS/pathaudit) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [mailtriage](https://github.com/TPOALOS/toolbox/tree/main/security/mailtriage) · [urlcheck](https://github.com/TPOALOS/toolbox/tree/main/security/urlcheck) · [pathaudit](https://github.com/TPOALOS/toolbox/tree/main/security/pathaudit) · [all 51 tools](https://tpoalos.github.io)

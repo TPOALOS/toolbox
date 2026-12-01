@@ -10,7 +10,7 @@ python3 logscrub.py app.log > app.scrubbed.log
 python3 logscrub.py app.log --stable      # same value -> same placeholder
 python3 logscrub.py app.log --literal acme-corp --literal db-prod-01 --report
 python3 logscrub.py app.log --literal-file internal-names.txt
-# or: pip install git+https://github.com/TPOALOS/logscrub && logscrub app.log
+# or: pip install git+https://github.com/TPOALOS/toolbox#subdirectory=privacy/logscrub && logscrub app.log
 ```
 
 ## Example
@@ -76,4 +76,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [shellhist-scrub](https://github.com/TPOALOS/shellhist-scrub) · [envdrift](https://github.com/TPOALOS/envdrift) · [pwlint](https://github.com/TPOALOS/pwlint) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [shellhist-scrub](https://github.com/TPOALOS/toolbox/tree/main/privacy/shellhist-scrub) · [envdrift](https://github.com/TPOALOS/toolbox/tree/main/privacy/envdrift) · [pwlint](https://github.com/TPOALOS/toolbox/tree/main/privacy/pwlint) · [all 51 tools](https://tpoalos.github.io)

@@ -37,7 +37,7 @@ A sample report built from synthetic data is in [docs/sample-report.html](docs/s
 Python 3.9 or newer.
 
 ```bash
-pip install git+https://github.com/TPOALOS/pocketledger
+pip install git+https://github.com/TPOALOS/toolbox#subdirectory=apps/pocketledger
 ```
 
 or run it straight from a clone with `python -m pocketledger`.
@@ -173,4 +173,4 @@ MIT. pocketledger is a bookkeeping and planning aid, not tax, legal or investmen
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [hostguard](https://github.com/TPOALOS/hostguard) · [portlens](https://github.com/TPOALOS/portlens) · [pcaplens](https://github.com/TPOALOS/pcaplens) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [hostguard](https://github.com/TPOALOS/hostguard) · [portlens](https://github.com/TPOALOS/toolbox/tree/main/apps/portlens) · [pcaplens](https://github.com/TPOALOS/toolbox/tree/main/apps/pcaplens) · [all 51 tools](https://tpoalos.github.io)

@@ -17,7 +17,7 @@ Offline, read-only, standard library only.
 ## Install and use
 
 ```bash
-pip install git+https://github.com/TPOALOS/ctxpack          # or copy ctxpack.py
+pip install git+https://github.com/TPOALOS/toolbox#subdirectory=ai/ctxpack          # or copy ctxpack.py
 ctxpack .                                  # to stdout
 ctxpack . -o packed.md                     # to a private file (mode 600, never overwrites without --force)
 ctxpack . --max-tokens 60000               # keep it inside a context window (README first, then shallow files)
@@ -58,4 +58,4 @@ MIT (c) TPOALOS
 
 ---
 
-**More tools by [TPOALOS](https://github.com/TPOALOS):** [tokcount](https://github.com/TPOALOS/tokcount) · [cmdguard](https://github.com/TPOALOS/cmdguard) · [mcpaudit](https://github.com/TPOALOS/mcpaudit) · [all 51 tools](https://tpoalos.github.io)
+**More tools by [TPOALOS](https://github.com/TPOALOS):** [tokcount](https://github.com/TPOALOS/toolbox/tree/main/ai/tokcount) · [cmdguard](https://github.com/TPOALOS/toolbox/tree/main/ai/cmdguard) · [mcpaudit](https://github.com/TPOALOS/toolbox/tree/main/ai/mcpaudit) · [all 51 tools](https://tpoalos.github.io)
