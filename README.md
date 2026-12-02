@@ -20,7 +20,7 @@ For any tool you can also clone the repository and run it from its folder:
 git clone https://github.com/TPOALOS/toolbox
 ```
 
-The five main tools have their own repositories: [hostguard](https://github.com/TPOALOS/hostguard), [detectlite](https://github.com/TPOALOS/detectlite), [backtestlint](https://github.com/TPOALOS/backtestlint), [riskmetrics](https://github.com/TPOALOS/riskmetrics), [edgelab](https://github.com/TPOALOS/edgelab).
+The six main projects have their own repositories: [huntrange](https://github.com/TPOALOS/huntrange), [hostguard](https://github.com/TPOALOS/hostguard), [detectlite](https://github.com/TPOALOS/detectlite), [backtestlint](https://github.com/TPOALOS/backtestlint), [riskmetrics](https://github.com/TPOALOS/riskmetrics), [edgelab](https://github.com/TPOALOS/edgelab).
 
 ## Bigger tools
 
