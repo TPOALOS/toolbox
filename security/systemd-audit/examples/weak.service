@@ -1,0 +1,11 @@
+[Unit]
+Description=Example of a weakly configured service
+
+[Service]
+ExecStartPre=+/usr/bin/install -d /run/app
+ExecStart=/tmp/build/app --config /etc/app.conf
+Environment=APP_ENV=production DB_PASSWORD=not-a-real-password-123
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

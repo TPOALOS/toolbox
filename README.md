@@ -3,7 +3,7 @@
 [![tests](https://github.com/TPOALOS/toolbox/actions/workflows/tests.yml/badge.svg)](https://github.com/TPOALOS/toolbox/actions/workflows/tests.yml)
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-**66 small command-line tools in one place.** Pure Python, no dependencies, defensive and read-only by default.
+**67 small command-line tools in one place.** Pure Python, no dependencies, defensive and read-only by default.
 Each tool lives in its own folder with its own README, tests and licence.
 
 ## Use a tool
@@ -86,6 +86,7 @@ The five main tools have their own repositories: [hostguard](https://github.com/
 | [**sshkey-audit**](security/sshkey-audit) | Read-only audit of ~/.ssh: keys without passphrase, weak key types, loose permissions, risky authorized_keys |
 | [**sudoers-audit**](security/sudoers-audit) | Lint sudoers files for NOPASSWD:ALL, broad rules, wildcards, shell-escape commands and risky Defaults |
 | [**symlinkcheck**](security/symlinkcheck) | Scan a directory tree for dangling, escaping, looping and sensitive-target symlinks without following them |
+| [**systemd-audit**](security/systemd-audit) | Lint systemd service files offline: root services, missing sandboxing, plain-text secrets, programs in /tmp, risky capabilities |
 | [**urlcheck**](security/urlcheck) | Spot phishing signs in a URL without opening it: look-alike domains, @ tricks, obfuscated IPs |
 
 ## Cloud, APIs and DNS

@@ -1,0 +1,17 @@
+[Unit]
+Description=Example of a hardened service
+
+[Service]
+DynamicUser=yes
+ExecStart=/usr/local/bin/app --config /etc/app.conf
+LoadCredential=db-password:/etc/app/db-password
+PrivateDevices=yes
+CapabilityBoundingSet=
+SystemCallFilter=@system-service
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+
+[Install]
+WantedBy=multi-user.target
