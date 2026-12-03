@@ -14,7 +14,7 @@ Swap in any folder below. `ctfhost`, `pcaplens`, `portlens` and the early experi
 [ctfhost](apps/ctfhost) · [pcaplens](apps/pcaplens) · [pocketledger](apps/pocketledger) · [portlens](apps/portlens)
 
 **AI assistants and agents**\
-[cmdguard](ai/cmdguard) · [ctxpack](ai/ctxpack) · [injectscan](ai/injectscan) · [mcpaudit](ai/mcpaudit) · [tokcount](ai/tokcount)
+[cmdguard](ai/cmdguard) · [ctxpack](ai/ctxpack) · [injectscan](ai/injectscan) · [jsonsalvage](ai/jsonsalvage) · [llmredact](ai/llmredact) · [mcpaudit](ai/mcpaudit) · [quotecheck](ai/quotecheck) · [tokcount](ai/tokcount)
 
 **Things that quietly break**\
 [backupcheck](ops/backupcheck) · [certwatch](ops/certwatch) · [cronnext](ops/cronnext) · [diskwatch](ops/diskwatch) · [dupefind](ops/dupefind) · [expirywatch](ops/expirywatch) · [jobwatch](ops/jobwatch)

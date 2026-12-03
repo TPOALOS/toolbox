@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jsonsalvage"
+version = "1.0.0"
+description = "Get valid JSON out of what a language model answered: finds it, repairs common mistakes and cut-off answers, checks required fields. No dependencies."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "TPOALOS"}]
+keywords = ["llm", "json", "repair", "structured-output", "validation"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+
+[project.urls]
+Homepage = "https://github.com/TPOALOS/toolbox/tree/main/ai/jsonsalvage"
+
+[project.scripts]
+jsonsalvage = "jsonsalvage:main"
+
+[tool.setuptools]
+py-modules = ["jsonsalvage"]

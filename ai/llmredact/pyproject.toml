@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llmredact"
+version = "1.0.0"
+description = "Take personal data and secrets out of a text before it goes to an AI chat, and put them back into the answer. Offline. No dependencies."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "TPOALOS"}]
+keywords = ["llm", "redaction", "pii", "privacy", "secrets", "prompt"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+
+[project.urls]
+Homepage = "https://github.com/TPOALOS/toolbox/tree/main/ai/llmredact"
+
+[project.scripts]
+llmredact = "llmredact:main"
+
+[tool.setuptools]
+py-modules = ["llmredact"]
