@@ -21,7 +21,7 @@ from .importers import Profile, StatementError, build_transactions, read_stateme
 from .model import Ledger, valid_account
 from .money import fmt_money, fmt_num, normalize_text
 from .parser import format_ledger, format_transaction, parse_date, parse_file, ParseError
-from .planning import affordable_principal, compare_extra, growth, monthly_payment, schedule, years_to_independence
+from .planning import affordable_principal, compare_extra, growth, schedule, years_to_independence
 from .reports import Analyzer, account_tree
 from .rules import parse_rules, rule_line, suggest_rules, uncategorized_summary
 from .validate import validate

@@ -2,7 +2,6 @@
 import argparse
 import csv
 import datetime
-import io
 import json
 import sys
 import time
@@ -167,6 +166,9 @@ def main(argv=None, out=None):
 
 
 def serve(args, out):
+    if not security.HAVE_SCRYPT:            # otherwise every registration and login would fail with a 500
+        sys.stderr.write("ctfhost: error: %s\n" % security.NO_SCRYPT)
+        return 2
     db.init_db(args.db)  # make sure the schema exists; never overwrites data
     app = App(args.db, secure_cookies=args.secure_cookies, trusted_proxy=args.trusted_proxy)
     if args.host not in LOOPBACK:

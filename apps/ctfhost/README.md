@@ -23,7 +23,8 @@ example challenges use obviously fake flags.
 
 ## Quick start
 
-Written for Python 3.8+ (tested on Python 3.14). Run from the repository root:
+Written for Python 3.9+, tested on 3.9 to 3.15. It needs `hashlib.scrypt`, which the Python that comes with macOS lacks (it is built
+with LibreSSL): use Python from python.org or Homebrew there. Run from the repository root:
 
 ```bash
 python3 -m ctfhost init --db ctf.db --name "My CTF" \

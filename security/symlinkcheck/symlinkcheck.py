@@ -8,7 +8,6 @@ import errno
 import json
 import os
 import re
-import stat
 import sys
 
 VERSION = "1.0.0"

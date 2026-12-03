@@ -4,6 +4,7 @@ from unittest import mock
 from ctfhost import security
 
 
+@unittest.skipUnless(security.HAVE_SCRYPT, security.NO_SCRYPT)
 class PasswordTests(unittest.TestCase):
     def setUp(self):
         p = mock.patch.object(security, "SCRYPT_N", 2 ** 8)

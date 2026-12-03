@@ -11,7 +11,7 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 
 from . import services, tlsinfo
-from .ports import HTTP_PORTS, TLS_PORTS
+from .ports import TLS_PORTS
 
 MAX_CONCURRENCY = 1000
 MAX_RATE = 5000

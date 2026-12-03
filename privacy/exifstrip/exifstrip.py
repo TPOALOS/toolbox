@@ -14,7 +14,6 @@ import os
 import struct
 import sys
 import tempfile
-import zlib
 
 __version__ = "1.0.0"
 

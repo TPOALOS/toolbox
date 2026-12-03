@@ -14,6 +14,11 @@ SCRYPT_R = 8
 SCRYPT_P = 1
 SCRYPT_MAXMEM = 128 * 1024 * 1024
 
+# Python built with LibreSSL, like the one that comes with macOS, has no scrypt.
+HAVE_SCRYPT = hasattr(hashlib, "scrypt")
+NO_SCRYPT = ("this Python has no hashlib.scrypt, which ctfhost needs for passwords. The Python that comes with macOS is "
+             "built with LibreSSL and lacks it: use Python from python.org or Homebrew.")
+
 USERNAME_RE = re.compile(r"^[A-Za-z0-9_-]{3,24}$")
 MIN_PASSWORD, MAX_PASSWORD = 8, 128
 MAX_FLAG_LENGTH = 256

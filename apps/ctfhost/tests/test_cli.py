@@ -116,3 +116,12 @@ class CliTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class NoScryptTests(unittest.TestCase):
+    def test_serve_refuses_without_scrypt(self):
+        err = io.StringIO()
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(security, "HAVE_SCRYPT", False), mock.patch("sys.stderr", err):
+            code = cli.main(["serve", "--db", os.path.join(d, "ctf.db"), "--port", "0"], out=io.StringIO())
+        self.assertEqual(code, 2)
+        self.assertIn("scrypt", err.getvalue())

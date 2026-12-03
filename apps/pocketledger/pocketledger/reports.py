@@ -13,7 +13,7 @@ import statistics
 from collections import defaultdict
 from dataclasses import dataclass, field
 from decimal import Decimal
-from typing import Dict, Iterable, List, Optional, Sequence, Tuple
+from typing import Dict, List, Optional, Sequence, Tuple
 
 from .engine import (Inventory, PriceBook, ZERO, add_months, balances, iter_postings, month_end,
                      month_start, months_between, sum_prefix, under)

@@ -9,7 +9,7 @@ import time
 import urllib.parse
 from http.cookies import SimpleCookie
 
-from . import __version__, db, scoring, security
+from . import db, scoring, security
 
 COOKIE = "ctfhost_session"
 MAX_BODY = 16 * 1024

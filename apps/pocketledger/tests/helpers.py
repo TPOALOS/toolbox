@@ -2,7 +2,6 @@
 
 import datetime as dt
 import io
-import os
 import tempfile
 from contextlib import redirect_stderr, redirect_stdout
 

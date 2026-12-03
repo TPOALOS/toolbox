@@ -6,7 +6,7 @@ import datetime as dt
 import math
 from decimal import Decimal
 from html import escape
-from typing import List, Optional, Sequence, Tuple
+from typing import List, Sequence, Tuple
 
 from .engine import add_months, month_start
 from .money import fmt_num
