@@ -37,6 +37,9 @@ Swap in any folder below. `ctfhost`, `pcaplens`, `portlens` and the early experi
 **Developer hygiene**\
 [dockerfile-audit](dev/dockerfile-audit) · [gha-audit](dev/gha-audit) · [npmscan](dev/npmscan) · [repolint](dev/repolint) · [reqpin](dev/reqpin) · [signcheck](dev/signcheck)
 
+**Physics and lab work**\
+[errprop](physics/errprop) · [fitlab](physics/fitlab) · [unitcalc](physics/unitcalc)
+
 **Finance**\
 [costmap](finance/costmap) · [ohlcvlint](finance/ohlcvlint) · [ruinsim](finance/ruinsim) · [slipcheck](finance/slipcheck) · [strategy-graveyard](finance/strategy-graveyard) · [walkforward](finance/walkforward)
 
